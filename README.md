@@ -70,7 +70,7 @@ hey, I'm Joel 👋 I learn by building things, shipping them, and finding out wh
   <img src="./assets/profile/uea.light.svg" width="720" alt="UEA, public alpha: deterministic code analysis, specialist routing and verification CLI; reproducible benchmark harness; source-based uv/pipx install documented.">
 </picture>
 
-**UEA** `public alpha` · deterministic engineering tools for coding agents · `uea-verify` CLI with source-based `uv`/`pipx` install documented · reproducible benchmark harness covers Tree-sitter, Z3, Hypothesis and verification; host-agent token savings remain unmeasured · [source](https://github.com/aspire488/Universal-Engineering-Augmentation)
+**UEA** `public alpha` · deterministic engineering tools for coding agents · `uea-verify` CLI with source-based install documented · release workflow now smoke-tests wheels and publishes through PyPI Trusted Publishing once configured · reproducible benchmark harness; token savings remain unmeasured · [source](https://github.com/aspire488/Universal-Engineering-Augmentation)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/aura.dark.svg">
@@ -78,7 +78,7 @@ hey, I'm Joel 👋 I learn by building things, shipping them, and finding out wh
   <img src="./assets/profile/aura.light.svg" width="720" alt="AURA, integration-validation branch: FastAPI memory and cognition backend with API, extension and integration tests; verification gate in progress.">
 </picture>
 
-**AURA** `implemented · verification pending` · KIO memory and cognition backend; latest source commit 5 November 2026 · backend and integration test code exist, but application CI/full integration pass is not established · [verification issue](https://github.com/aspire488/AURA/issues/2) · [source](https://github.com/aspire488/AURA)
+**AURA** `implemented · partial CI verified` · KIO memory and cognition backend · deterministic knowledge-extractor tests and Python 3.14 CI merged and passing · full Docker-backed integration verification remains pending · [verification issue](https://github.com/aspire488/AURA/issues/2) · [source](https://github.com/aspire488/AURA)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/rag.dark.svg">
