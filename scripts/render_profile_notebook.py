@@ -151,11 +151,15 @@ def hero(t: dict) -> str:
     return p.svg()
 
 
-def pipo(t: dict) -> str:
+def pipo(t: dict, downloads: int | None = None) -> str:
     p = Page(t, 11, "Pipo's loop: you close the app, time passes, he builds, naps and heads out, you come back and he tells you what happened. No account, no analytics. Shipped as a v1.0 APK.")
     p.heading("Pipo")
     p.stamp("SHIPPED · v1.0", delay=1.6)
     flowchart(p, ["you close the app", "time passes", "he builds, naps, heads out", "you come back: he tells you"], 2 * RULE + 20)
+    # Live release traction, refreshed by the scheduled profile-card workflow.
+    p.box(535, 5 * RULE - 6, 160, 86, delay=0.8)
+    p.text(550, 5 * RULE + 30, str(downloads) if downloads is not None else "—", size=40, weight="700", fill="accent", delay=0.9)
+    p.text(550, 5 * RULE + 62, "APK DOWNLOADS", size=20, fill="muted", delay=1.0)
     # The loop closes, from the last step back to the first, and keeps going round.
     p.parts.append(
         f'<path d="M{X + 470} {2 * RULE + 256}H{W - 40}V{2 * RULE + 40}H{X + 300}" fill="none" stroke="{t["accent"]}" '
@@ -367,6 +371,25 @@ def codeflow(t: dict) -> str:
 
 # ---------------------------------------------------------------- live tally
 
+def fetch_pipo_downloads() -> int:
+    """Read the v1.0 APK asset's live GitHub download count."""
+    req = urllib.request.Request(
+        "https://api.github.com/repos/aspire488/Pipo/releases/tags/v1.0",
+        headers={
+            "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "User-Agent": "aspire488-profile-notebook",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=30) as response:
+        release = json.load(response)
+    apk = next((asset for asset in release.get("assets", []) if asset.get("name") == "Pipo.apk"), None)
+    if apk is None or not isinstance(apk.get("download_count"), int):
+        raise RuntimeError("Pipo v1.0 APK asset/download_count was not present; keeping the last card")
+    return apk["download_count"]
+
+
 def fetch_upstream() -> tuple[dict, int]:
     """Count pull requests to repositories owned by others, by state."""
     query = """
@@ -444,8 +467,13 @@ PAGES = {"hero": hero, "pipo": pipo, "eventhorizon": event_horizon, "codeflow-pa
 
 
 def main() -> None:
-    files = {f"{name}.{theme}.svg": draw(t) for name, draw in PAGES.items() for theme, t in THEMES.items()}
-    if os.environ.get("GITHUB_TOKEN"):
+    token = os.environ.get("GITHUB_TOKEN")
+    pipo_downloads = fetch_pipo_downloads() if token else None
+    files = {
+        f"{name}.{theme}.svg": (pipo(t, pipo_downloads) if name == "pipo" else draw(t))
+        for name, draw in PAGES.items() for theme, t in THEMES.items()
+    }
+    if token:
         counts, repos = fetch_upstream()
         today = dt.datetime.now(dt.timezone.utc).date()
         files.update({f"tally.{theme}.svg": tally(t, counts, repos, today) for theme, t in THEMES.items()})
