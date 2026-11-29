@@ -32,7 +32,7 @@ hey, I'm Joel 👋 I learn by building things, shipping them, and finding out wh
   <img src="./assets/profile/pipo.light.svg" width="720" alt="Pipo, shipped v1.0: you close the app, time passes, he builds, naps and heads out, you come back and he tells you what happened.">
 </picture>
 
-**Pipo** `shipped · v1.0` · a little robot who lives in your phone · [get the APK](https://github.com/aspire488/Pipo/releases/tag/v1.0) · [source](https://github.com/aspire488/Pipo)
+**Pipo** `shipped · v1.0` · a little robot who lives in your phone · 62 GitHub APK downloads (29 Nov 2026) · [get the APK](https://github.com/aspire488/Pipo/releases/tag/v1.0) · [source](https://github.com/aspire488/Pipo)
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/aspire488/badge.svg)](https://hub.xerj.org/contributors/aspire488)
 
