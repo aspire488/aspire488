@@ -108,6 +108,10 @@ hey, I'm Joel 👋 I learn by building things, shipping them, and finding out wh
 
 </details>
 
+## Official release credit
+
+**Microsoft PyRIT · v1.2.0** — contributed the [Dataset Summary API](https://github.com/microsoft/PyRIT/pull/2762), with **@aspire488 explicitly named in Microsoft's official [v1.2.0 release notes](https://github.com/microsoft/PyRIT/releases/tag/v1.2.0)** under *New Contributors* (13 November 2026). [Full evidence in OSS Atlas](https://github.com/aspire488/oss-atlas/blob/main/research/2026-11-30-pyrit-v1.2.0-release-credit.md).
+
 ## Other people's code
 
 <picture>
