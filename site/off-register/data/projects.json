@@ -19,14 +19,14 @@
         "JavaScript",
         "Python"
       ],
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "evidence": [
         "release v1.0 (2026-10-04)",
         "live: https://aspire488.github.io/Pipo/",
         "tests: 45 files",
         "CI: failure",
         "README 11.5 kB",
-        "commits: 77"
+        "commits: 89"
       ],
       "visual": "art/pipo.svg",
       "links": [
@@ -251,6 +251,7 @@
       "updated": "2026-11-15",
       "evidence": [
         "tests: 92 files",
+        "CI: passing",
         "README 52.5 kB",
         "commits: 66"
       ],
@@ -276,12 +277,12 @@
       "languages": [
         "Python"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "evidence": [
         "tests: 1 files",
-        "CI: failure",
+        "CI: passing",
         "README 9.9 kB",
-        "commits: 459"
+        "commits: 469"
       ],
       "visual": null,
       "links": [
