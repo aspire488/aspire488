@@ -20,19 +20,27 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
 
 ## Shipped
 
-<a href="https://github-wrapped-red.vercel.app"><picture>
+<p>
+  <a href="https://github-wrapped-red.vercel.app">
+    <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/wrapped.dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/profile/wrapped.light.svg">
   <img src="./assets/profile/wrapped.light.svg" width="720" alt="GitHub Wrapped, shipped and live: type any GitHub username, get a year in code as 16 animated cards. Guess four answers, unwrap a gift, get a dev card. Mine came out Late bloomer.">
-</picture></a>
+    </picture>
+  </a>
+</p>
 
-**GitHub Wrapped** `shipped · live` · your commits have been talking: type any username and watch the year play back, with a quiz, a gift and a dev card · 9 unit tests pass, not tried on a real phone yet · [play yours](https://github-wrapped-red.vercel.app) · [watch mine](https://github-wrapped-red.vercel.app/?u=aspire488) · [source](https://github.com/aspire488/github-wrapped)
+**GitHub Wrapped** `shipped · live` · your commits have been talking: type any username and watch the year play back, with a quiz, a code twin, a gift and a dev card · 11 unit tests pass, not tried on a real phone yet · [play yours](https://github-wrapped-red.vercel.app) · [watch mine](https://github-wrapped-red.vercel.app/?u=aspire488) · [source](https://github.com/aspire488/github-wrapped)
 
-<a href="https://event-horizon-teal.vercel.app"><picture>
+<p>
+  <a href="https://event-horizon-teal.vercel.app">
+    <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/eventhorizon.dark.svg?v=2">
   <source media="(prefers-color-scheme: light)" srcset="./assets/profile/eventhorizon.light.svg?v=2">
   <img src="./assets/profile/eventhorizon.light.svg?v=2" width="720" alt="Event Horizon, shipped and live: a cosmic physics sandbox in the browser. Drop a black hole, set off a supernova, throw a planet into orbit, then rewind, undo or save. 7 tools, 6 worlds. The app still calls itself GOD MODE.">
-</picture></a>
+    </picture>
+  </a>
+</p>
 
 **Event Horizon** `shipped · live` · a cosmic physics sandbox: bend gravity, feed black holes, set off supernovas · 46 unit tests + 18 browser checks pass, not tried on real touch hardware yet · [enter the universe](https://event-horizon-teal.vercel.app) · [source](https://github.com/aspire488/event-horizon)
 
