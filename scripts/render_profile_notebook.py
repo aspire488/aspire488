@@ -193,6 +193,30 @@ def event_horizon(t: dict) -> str:
     return p.svg()
 
 
+def github_wrapped(t: dict) -> str:
+    p = Page(t, 10, "GitHub Wrapped, shipped and live: type any GitHub username, get a year in code as 16 animated cards. Guess four answers, unwrap a gift, get a dev card. Mine came out Late bloomer.")
+    p.heading("GitHub Wrapped")
+    p.stamp("SHIPPED · LIVE", y=7 * RULE - 6, delay=1.9)  # under the notes: the long heading fills the top line
+    # A username goes in, a row of story cards comes out.
+    p.box(X, 2 * RULE + 20, 290, delay=0.2)
+    p.text(X + 16, 2 * RULE + 48, "@any-username", delay=0.2)
+    p.arrow(X + 145, 2 * RULE + 66, X + 145, 2 * RULE + 96, "accent", delay=0.5)
+    cx, cy = X + 145, 6 * RULE + 10
+    for i, tilt in enumerate((-9, -4, 0, 4, 9)):
+        front, w, h = (True, 60, 88) if i == 2 else (False, 44, 68)
+        x, y = cx + (i - 2) * 62, cy + abs(i - 2) * 3
+        p.parts.append(
+            f'<g transform="rotate({tilt} {x} {y})"><rect x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" rx="7" '
+            f'fill="none" stroke="{t["accent" if front else "box"]}" stroke-width="{3 if front else 2}"{anim("pop", 0.8 + i * 0.12)}/></g>'
+        )
+    p.text(cx, cy + 13, "16", size=38, family=SERIF, weight="700", fill="accent", anchor="middle", delay=1.4)
+    for i, s in enumerate(["guess your own year", "unwrap a gift", "get a dev card", "save it as a video"]):
+        p.text(430, (3 + i) * RULE + 8, s, size=24, family=SERIF, italic=True, fill="accent" if i == 1 else "muted", delay=1.2 + i * 0.15)
+    p.text(X, 9 * RULE - 4, "16 cards · 4 guesses · no sign-in", size=24, delay=1.6)
+    p.text(X, 10 * RULE - 4, "mine said: late bloomer", size=24, family=SERIF, italic=True, fill="muted", delay=1.8)
+    return p.svg()
+
+
 def kio(t: dict) -> str:
     p = Page(t, 9, "KIO convergence gates: C-1 context, C-2 registry and C-3 planning ticked, C-4 response next, C-7 plug in AURA later.")
     p.heading("KIO")
@@ -463,7 +487,7 @@ def tally(t: dict, counts: dict, repos: int, today: dt.date) -> str:
     return p.svg()
 
 
-PAGES = {"hero": hero, "pipo": pipo, "eventhorizon": event_horizon, "codeflow-paper": codeflow, "kio": kio, "uea": uea, "aura": aura, "rag": rag, "ghops": ghops}
+PAGES = {"hero": hero, "pipo": pipo, "eventhorizon": event_horizon, "wrapped": github_wrapped, "codeflow-paper": codeflow, "kio": kio, "uea": uea, "aura": aura, "rag": rag, "ghops": ghops}
 
 
 def main() -> None:

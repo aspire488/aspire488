@@ -20,6 +20,14 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
 
 ## Shipped
 
+<a href="https://github-wrapped-red.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/wrapped.dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile/wrapped.light.svg">
+  <img src="./assets/profile/wrapped.light.svg" width="720" alt="GitHub Wrapped, shipped and live: type any GitHub username, get a year in code as 16 animated cards. Guess four answers, unwrap a gift, get a dev card. Mine came out Late bloomer.">
+</picture></a>
+
+**GitHub Wrapped** `shipped · live` · your commits have been talking: type any username and watch the year play back, with a quiz, a gift and a dev card · 9 unit tests pass, not tried on a real phone yet · [play yours](https://github-wrapped-red.vercel.app) · [watch mine](https://github-wrapped-red.vercel.app/?u=aspire488) · [source](https://github.com/aspire488/github-wrapped)
+
 <a href="https://event-horizon-teal.vercel.app"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/eventhorizon.dark.svg?v=2">
   <source media="(prefers-color-scheme: light)" srcset="./assets/profile/eventhorizon.light.svg?v=2">

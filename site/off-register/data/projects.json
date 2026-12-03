@@ -19,14 +19,14 @@
         "JavaScript",
         "Python"
       ],
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "evidence": [
         "release v1.0 (2026-10-04)",
         "live: https://aspire488.github.io/Pipo/",
         "tests: 45 files",
-        "CI: failure",
-        "README 11.5 kB",
-        "commits: 89"
+        "CI: passing",
+        "README 11.7 kB",
+        "commits: 90"
       ],
       "visual": "art/pipo.svg",
       "links": [
@@ -172,6 +172,43 @@
           "href": "https://github.com/aspire488/campus-bus"
         }
       ]
+    },
+    {
+      "repo": "github-wrapped",
+      "title": "GitHub Wrapped",
+      "what": "Type any GitHub username and the year plays back as a story: guess your stats, unwrap a gift, get a dev card.",
+      "stack": "vanilla JavaScript, WebGL",
+      "status": "shipped, live. 9 unit tests pass, run by hand. not tried on a real phone yet.",
+      "url": "https://github.com/aspire488/github-wrapped",
+      "demo": "https://github-wrapped-red.vercel.app",
+      "page": null,
+      "release": null,
+      "category": "web",
+      "languages": [
+        "JavaScript"
+      ],
+      "updated": "2026-12-03",
+      "evidence": [
+        "live: https://github-wrapped-red.vercel.app",
+        "tests: 1 files",
+        "README 5.7 kB",
+        "commits: 5"
+      ],
+      "visual": "art/github-wrapped.svg",
+      "links": [
+        {
+          "label": "play yours",
+          "href": "https://github-wrapped-red.vercel.app"
+        },
+        {
+          "label": "watch mine",
+          "href": "https://github-wrapped-red.vercel.app/?u=aspire488"
+        },
+        {
+          "label": "GitHub",
+          "href": "https://github.com/aspire488/github-wrapped"
+        }
+      ]
     }
   ],
   "more": [
@@ -282,7 +319,7 @@
         "tests: 1 files",
         "CI: passing",
         "README 9.9 kB",
-        "commits: 476"
+        "commits: 477"
       ],
       "visual": null,
       "links": [
@@ -382,6 +419,7 @@
     "gh-ops": "discovered",
     "gitfut": "fork",
     "github-profile-analyzer": "fork",
+    "github-wrapped": "featured",
     "GoalAI-Score-predictor-26": "fork",
     "hermes-agent": "fork",
     "hiero-bot-py": "fork",

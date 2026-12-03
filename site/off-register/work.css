@@ -1,6 +1,6 @@
 /* The work, the compact list and the open-source blocks. Loaded after style.css, overrides its #rest rules. */
 
-/* ---------- the work: four large rows ---------- */
+/* ---------- the work: large rows ---------- */
 .bench{--art:88px}
 .bench li{align-items:start;column-gap:var(--m)}
 .bench h3{grid-column:1;grid-row:1/3}
