@@ -3,9 +3,15 @@
     "repo": "microsoft/PyRIT",
     "name": "Microsoft PyRIT",
     "kind": "AI red-teaming framework",
-    "prs": [2762, 3429, 2976, 2882, 2823],
+    "prs": [2762, 3429, 2976, 2882, 2823, 3885],
     "lead": 2762,
-    "note": "Added a memory-backed dataset summary API (#2762, 11 files, with tests) for PyRIT's planned dataset explorer, then four fixes: XInclude-based XXE detection, an empty-string false positive in exact text matching, HarmBench context strings being dropped, and converter identifiers that collided across word-selection strategies."
+    "credit": {
+      "text": "Contributed the Dataset Summary API to Microsoft's PyRIT; acknowledged in the official PyRIT v1.2.0 release notes.",
+      "detail": "Listed under New Contributors, 13 November 2026.",
+      "url": "https://github.com/microsoft/PyRIT/releases/tag/v1.2.0",
+      "evidence": "https://github.com/aspire488/oss-atlas/blob/main/research/2026-11-30-pyrit-v1.2.0-release-credit.md"
+    },
+    "note": "Added a memory-backed dataset summary API (#2762, 11 files, with tests) for PyRIT's planned dataset explorer, then five fixes: XInclude-based XXE detection, an empty-string false positive in exact text matching, HarmBench context strings being dropped, converter identifiers that collided across word-selection strategies, and failed media downloads that were not rejected."
   },
   {
     "repo": "UKGovernmentBEIS/inspect_ai",

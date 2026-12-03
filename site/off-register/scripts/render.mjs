@@ -55,12 +55,14 @@ export function renderUpstream(c) {
           <p class="up-kind">${esc(g.kind)}</p>
           <h3>${link(`https://github.com/${g.repo}`, g.name, '', false)}</h3>
           <p class="up-count"><b>${g.prs.length}</b> merged</p>
-          <p class="up-note">${esc(g.note)}</p>
+${g.credit ? `          <div class="up-credit"><p>${esc(g.credit.text)}</p><p class="up-credit-meta">${esc(g.credit.detail)} ${link(g.credit.url, 'release notes')} ${link(g.credit.evidence, 'evidence')}</p></div>
+` : ''}          <p class="up-note">${esc(g.note)}</p>
           <p class="up-prs">${prs}</p>
         </article>`;
   });
   const n = c.counts;
-  return `<div class="up-feat">\n${groups.join('\n')}\n      </div>
+  return `<p class="up-total"><b>${n.merged}</b> pull requests merged upstream</p>
+      <div class="up-feat">\n${groups.join('\n')}\n      </div>
       <p class="up-more">${n.merged} pull requests merged into other people's projects, ${n.open} still open, ${n.draft} drafts, ${n.closed} closed without merging. ${link(c.atlas, 'Explore the rest of my open-source work')}</p>`;
 }
 

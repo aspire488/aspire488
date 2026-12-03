@@ -36,6 +36,10 @@ test('upstream block', () => {
   });
   assert.ok(html.includes('data-repo="o/r"') && html.includes('<b>1</b> merged') && html.includes('n &lt;x&gt;'));
   assert.ok(html.includes('title="fix &quot;y&quot;"'));
+  assert.ok(html.includes('<b>2</b> pull requests merged upstream') && !html.includes('up-credit'));
+  const credit = { text: 'named <here>', detail: 'd', url: 'https://github.com/o/r/releases/tag/v1', evidence: 'https://github.com/a/b' };
+  const credited = renderUpstream({ counts: { merged: 1, open: 0, draft: 0, closed: 0 }, atlas: 'https://github.com/a/b', featured: [{ repo: 'o/r', name: 'R', kind: 'k', note: 'n', credit, prs: [] }] });
+  assert.ok(credited.includes('named &lt;here&gt;') && credited.includes('href="https://github.com/o/r/releases/tag/v1"'));
   assert.ok(html.includes("2 pull requests merged into other people's projects, 3 still open, 1 drafts, 4 closed without merging"));
 });
 test('markers are replaced; absent markers never read data', () => {

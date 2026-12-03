@@ -32,7 +32,7 @@ export function build(prs, groups, warn = console.warn) {
     }
     if (!kept.length) { warn(`${g.repo}: no merged PRs left, group dropped`); continue; }
     kept.sort((a, b) => (b.number === g.lead) - (a.number === g.lead)); // stable: lead first, config order otherwise
-    featured.push({ repo: g.repo, name: g.name, kind: g.kind, note: g.note, prs: kept });
+    featured.push({ repo: g.repo, name: g.name, kind: g.kind, note: g.note, ...(g.credit && { credit: g.credit }), prs: kept });
   }
   return {
     counts, featured,
