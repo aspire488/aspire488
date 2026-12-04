@@ -175,7 +175,7 @@ def event_horizon(t: dict) -> str:
                     "throw a planet into orbit, then rewind, undo or save. 7 tools, 6 worlds. 46 unit tests and 18 browser checks pass. "
                     "The app still calls itself GOD MODE.")
     p.heading("Event Horizon")
-    p.stamp("SHIPPED · LIVE", y=7 * RULE - 6, delay=1.9)  # under the notes: the long heading fills the top line
+    p.stamp("v2.0 · LIVE", y=7 * RULE - 6, delay=1.9)  # under the notes: the long heading fills the top line
     # A black hole with a planet's orbit drawn round it, and a supernova going off beside it.
     cx, cy = 210, 4 * RULE + 30
     p.parts.append(f'<circle cx="{cx}" cy="{cy}" r="30" fill="{t["ink"]}"{anim("pop", 0.2)}/>')
@@ -194,9 +194,9 @@ def event_horizon(t: dict) -> str:
 
 
 def github_wrapped(t: dict) -> str:
-    p = Page(t, 10, "GitHub Wrapped, shipped and live: type any GitHub username, get a year in code as 16 animated cards. Guess four answers, unwrap a gift, get a dev card. Mine came out Late bloomer.")
+    p = Page(t, 10, "GitHub Wrapped v2.0, live: type any GitHub username, get a year in code as up to 18 animated cards, hosted by Squishy the mascot, with sound, a quiz, a dev doppelgänger and a dev card. Mine came out Late bloomer.")
     p.heading("GitHub Wrapped")
-    p.stamp("SHIPPED · LIVE", y=7 * RULE - 6, delay=1.9)  # under the notes: the long heading fills the top line
+    p.stamp("v2.0 · LIVE", y=7 * RULE - 6, delay=1.9)  # under the notes: the long heading fills the top line
     # A username goes in, a row of story cards comes out.
     p.box(X, 2 * RULE + 20, 290, delay=0.2)
     p.text(X + 16, 2 * RULE + 48, "@any-username", delay=0.2)
@@ -209,10 +209,10 @@ def github_wrapped(t: dict) -> str:
             f'<g transform="rotate({tilt} {x} {y})"><rect x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" rx="7" '
             f'fill="none" stroke="{t["accent" if front else "box"]}" stroke-width="{3 if front else 2}"{anim("pop", 0.8 + i * 0.12)}/></g>'
         )
-    p.text(cx, cy + 13, "16", size=38, family=SERIF, weight="700", fill="accent", anchor="middle", delay=1.4)
-    for i, s in enumerate(["guess your own year", "unwrap a gift", "get a dev card", "save it as a video"]):
+    p.text(cx, cy + 13, "18", size=38, family=SERIF, weight="700", fill="accent", anchor="middle", delay=1.4)
+    for i, s in enumerate(["guess your own year", "meet your doppelgänger", "get a dev card", "share one image"]):
         p.text(430, (3 + i) * RULE + 8, s, size=24, family=SERIF, italic=True, fill="accent" if i == 1 else "muted", delay=1.2 + i * 0.15)
-    p.text(X, 9 * RULE - 4, "16 cards · 4 guesses · no sign-in", size=24, delay=1.6)
+    p.text(X, 9 * RULE - 4, "18 cards · Squishy · sound · no sign-in", size=24, delay=1.6)
     p.text(X, 10 * RULE - 4, "mine said: late bloomer", size=24, family=SERIF, italic=True, fill="muted", delay=1.8)
     return p.svg()
 

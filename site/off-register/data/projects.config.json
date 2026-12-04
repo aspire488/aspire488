@@ -191,9 +191,9 @@
     },
     "github-wrapped": {
       "title": "GitHub Wrapped",
-      "what": "Type any GitHub username and the year plays back as a story: guess your stats, unwrap a gift, get a dev card.",
-      "stack": "vanilla JavaScript, WebGL",
-      "status": "shipped, live. 11 unit tests pass, run by hand. not tried on a real phone yet.",
+      "what": "Type any GitHub username and the year plays back as a story hosted by Squishy the mascot: quizzes, a spinning Earth, your dev doppelgänger among about 120 well-known developers, a dev card and one share image for any app.",
+      "stack": "vanilla JavaScript, WebGL, Web Audio",
+      "status": "shipped, live, v2.0. 15 unit tests pass. checked at phone, tablet and desktop sizes.",
       "demo": "https://github-wrapped-red.vercel.app",
       "visual": "art/github-wrapped.svg",
       "links": [
