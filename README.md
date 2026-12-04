@@ -25,12 +25,12 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
     <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/wrapped.dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/profile/wrapped.light.svg">
-  <img src="./assets/profile/wrapped.light.svg" width="720" alt="GitHub Wrapped, shipped and live: type any GitHub username, get a year in code as 16 animated cards. Guess four answers, unwrap a gift, get a dev card. Mine came out Late bloomer.">
+  <img src="./assets/profile/wrapped.light.svg" width="720" alt="GitHub Wrapped, shipped and live: type any GitHub username, get a year in code as up to 18 animated cards. Guess four answers, unwrap a gift, get a dev card. Mine came out Late bloomer.">
     </picture>
   </a>
 </p>
 
-**GitHub Wrapped** `shipped · live` · your commits have been talking: type any username and watch the year play back, with a quiz, a code twin, a gift and a dev card · 11 unit tests pass, not tried on a real phone yet · [play yours](https://github-wrapped-red.vercel.app) · [watch mine](https://github-wrapped-red.vercel.app/?u=aspire488) · [source](https://github.com/aspire488/github-wrapped)
+**GitHub Wrapped** `v2.0 · live` · your commits have been talking: type any username and watch the year play back, with a quiz, a dev doppelgänger, a gift, a dev card, Squishy the mascot, sound and effects made in code, and one share image for any app · 15 unit tests pass, reviewed at phone, tablet and desktop sizes · [play yours](https://github-wrapped-red.vercel.app) · [watch mine](https://github-wrapped-red.vercel.app/?u=aspire488) · [source](https://github.com/aspire488/github-wrapped)
 
 <p>
   <a href="https://event-horizon-teal.vercel.app">
