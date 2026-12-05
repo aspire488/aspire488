@@ -195,8 +195,8 @@
         "release v2.0.0 (2026-12-04)",
         "live: https://github-wrapped-red.vercel.app",
         "tests: 1 files",
-        "README 15.1 kB",
-        "commits: 29"
+        "README 15.9 kB",
+        "commits: 34"
       ],
       "visual": "art/github-wrapped.svg",
       "links": [
@@ -323,7 +323,7 @@
         "tests: 1 files",
         "CI: passing",
         "README 9.9 kB",
-        "commits: 477"
+        "commits: 478"
       ],
       "visual": null,
       "links": [
