@@ -45,9 +45,9 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
 **Event Horizon** `shipped · live` · a cosmic physics sandbox: bend gravity, feed black holes, set off supernovas · 46 unit tests + 18 browser checks pass, not tried on real touch hardware yet · [enter the universe](https://event-horizon-teal.vercel.app) · [source](https://github.com/aspire488/event-horizon)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pipo.dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pipo.light.svg">
-  <img src="./assets/profile/pipo.light.svg" width="720" alt="Pipo, shipped v1.0: you close the app, time passes, he builds, naps and heads out, you come back and he tells you what happened.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pipo.dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pipo.light.svg?v=2">
+  <img src="./assets/profile/pipo.light.svg?v=2" width="720" alt="Pipo, shipped v1.0: you close the app, time passes, he builds, naps and heads out, you come back and he tells you what happened.">
 </picture>
 
 **Pipo** `shipped · v1.0` · a little robot who lives in your phone · [![Live GitHub APK downloads](https://img.shields.io/github/downloads/aspire488/Pipo/v1.0/total?style=flat-square&color=8FF5E2&label=APK%20downloads)](https://github.com/aspire488/Pipo/releases/tag/v1.0) · [get the APK](https://github.com/aspire488/Pipo/releases/tag/v1.0) · [source](https://github.com/aspire488/Pipo)
