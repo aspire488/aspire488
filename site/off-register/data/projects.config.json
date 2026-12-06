@@ -11,6 +11,7 @@
   ],
   "archive": [],
   "pinned": [
+    "agent-engineering-toolkit",
     "Kio",
     "Universal-Engineering-Augmentation",
     "gh-ops",
@@ -208,6 +209,22 @@
         {
           "label": "GitHub",
           "href": "https://github.com/aspire488/github-wrapped"
+        }
+      ]
+    },
+    "agent-engineering-toolkit": {
+      "title": "Agent Engineering Toolkit",
+      "what": "16 skills and 12 agents that teach coding agents the boring parts (tests, security, deploys, docs, design), written once and installed into Claude Code, Codex, Gemini CLI, OpenCode or Copilot by one tiny CLI.",
+      "stack": "Node.js, Markdown, Agent Skills",
+      "status": "shipped, v1.0.2. CI green on the installer and 8 runnable templates. haven't tested every skill firing inside a live agent yet. Cursor is manual for now.",
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/aspire488/agent-engineering-toolkit"
+        },
+        {
+          "label": "Release",
+          "href": "https://github.com/aspire488/agent-engineering-toolkit/releases/latest"
         }
       ]
     }

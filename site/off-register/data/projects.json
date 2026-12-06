@@ -24,7 +24,7 @@
         "release v1.0 (2026-10-04)",
         "live: https://aspire488.github.io/Pipo/",
         "tests: 45 files",
-        "CI: failure",
+        "CI: passing",
         "README 11.7 kB",
         "commits: 90"
       ],
@@ -97,23 +97,23 @@
       "demo": "https://codeflow-app-sigma.vercel.app",
       "page": "./codeflow/",
       "release": {
-        "tag": "v1.1.0",
-        "date": "2026-11-09"
+        "tag": "v1.3.0",
+        "date": "2026-12-06"
       },
       "category": "web",
       "languages": [
         "JavaScript",
-        "CSS",
-        "HTML"
+        "C",
+        "CSS"
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-06",
       "evidence": [
-        "release v1.1.0 (2026-11-09)",
+        "release v1.3.0 (2026-12-06)",
         "live: https://codeflow-app-sigma.vercel.app",
-        "tests: 10 files",
+        "tests: 24 files",
         "CI: passing",
-        "README 5.9 kB",
-        "commits: 49"
+        "README 7.8 kB",
+        "commits: 54"
       ],
       "visual": "art/codeflow.svg",
       "links": [
@@ -216,6 +216,45 @@
     }
   ],
   "more": [
+    {
+      "repo": "agent-engineering-toolkit",
+      "title": "Agent Engineering Toolkit",
+      "what": "16 skills and 12 agents that teach coding agents the boring parts (tests, security, deploys, docs, design), written once and installed into Claude Code, Codex, Gemini CLI, OpenCode or Copilot by one tiny CLI.",
+      "stack": "Node.js, Markdown, Agent Skills",
+      "status": "shipped, v1.0.2. CI green on the installer and 8 runnable templates. haven't tested every skill firing inside a live agent yet. Cursor is manual for now.",
+      "url": "https://github.com/aspire488/agent-engineering-toolkit",
+      "demo": null,
+      "page": null,
+      "release": {
+        "tag": "v1.0.2",
+        "date": "2026-12-06"
+      },
+      "category": "web",
+      "languages": [
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "updated": "2026-12-06",
+      "evidence": [
+        "release v1.0.2 (2026-12-06)",
+        "tests: 14 files",
+        "CI: passing",
+        "README 15.0 kB",
+        "commits: 4"
+      ],
+      "visual": null,
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/aspire488/agent-engineering-toolkit"
+        },
+        {
+          "label": "Release",
+          "href": "https://github.com/aspire488/agent-engineering-toolkit/releases/latest"
+        }
+      ]
+    },
     {
       "repo": "Kio",
       "title": "KIO",
@@ -323,7 +362,7 @@
         "tests: 1 files",
         "CI: passing",
         "README 9.9 kB",
-        "commits: 478"
+        "commits: 479"
       ],
       "visual": null,
       "links": [
@@ -401,6 +440,7 @@
   ],
   "states": {
     "agent-bench": "fork",
+    "agent-engineering-toolkit": "discovered",
     "agent-framework": "fork",
     "agentfield": "fork",
     "agentscope-java": "fork",

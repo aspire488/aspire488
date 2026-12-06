@@ -52,7 +52,7 @@ Trade-offs settled:
 ## Files
 
 - `scripts/render_profile_notebook.py` writes the hero and the notebook pages
-  (`assets/profile/{hero,pipo,eventhorizon,wrapped,kio,uea,aura,rag,ghops,tally}.{light,dark}.svg`). The project pages are
+  (`assets/profile/{hero,pipo,eventhorizon,wrapped,kio,uea,aura,rag,ghops,toolkit,tally}.{light,dark}.svg`). The project pages are
   static; run it by hand after changing a fact. The tally page is live: with `GITHUB_TOKEN` set (as in
   the workflow) it recounts upstream pull requests from the GitHub API every run.
 - The pages animate once on load (stamps, ticks, arrows, boxes; Pipo's loop keeps flowing). The

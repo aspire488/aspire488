@@ -286,6 +286,35 @@ def ghops(t: dict) -> str:
     return p.svg()
 
 
+def toolkit(t: dict) -> str:
+    p = Page(t, 11, "Agent Engineering Toolkit, shipped v1.0.2: 16 skills and 12 agents written once, installed by one small CLI "
+                    "(aet) into Claude Code, Codex, Gemini CLI, OpenCode and Copilot; Cursor is manual for now. "
+                    "Haiku does the chores, Sonnet builds, Opus only when it earns it.")
+    p.heading("Agent Toolkit")
+    p.stamp("SHIPPED", delay=2.0)
+    p.text(X, 3 * RULE - 4, "write the know-how once, every agent gets it", size=24, family=SERIF, italic=True, fill="muted", delay=0.1)
+    # Two sources on the left feed one installer in the middle, which fans out to each coding agent.
+    for i, s in enumerate(["16 skills", "12 agents"]):
+        y = 3 * RULE + 20 + i * 108
+        p.box(X, y, 180, delay=0.2 + i * 0.2)
+        p.text(X + 16, y + 28, s, delay=0.2 + i * 0.2)
+    p.line(f"M{X + 180} {3 * RULE + 40}H270V{3 * RULE + 148}H{X + 180}", "muted", delay=0.6)
+    p.arrow(270, 5 * RULE + 2, 306, 5 * RULE + 2, delay=0.8)
+    p.box(310, 5 * RULE - 18, 78, delay=0.9)
+    p.text(326, 5 * RULE + 10, "aet", weight="700", delay=0.9)
+    hosts = ["Claude Code", "Codex", "Gemini CLI", "OpenCode", "Copilot"]
+    for i, h in enumerate(hosts + ["Cursor · manual"]):
+        y = (3 + i) * RULE + 28
+        d = 1.1 + i * 0.12
+        manual = i == len(hosts)
+        p.line(f"M392 {5 * RULE + 2}L438 {y - 8}", "muted" if manual else "accent", width=1.5, delay=d)
+        p.text(446, y, h, fill="muted" if manual else "ink", delay=d)
+    p.text(X, 10 * RULE + 4, "haiku does chores · sonnet builds", size=24, fill="muted", delay=1.9)
+    p.text(X, 11 * RULE + 4, "opus only when it earns it", size=24, family=SERIF, italic=True, fill="accent", delay=2.1)
+    p.text(W - 30, 11 * RULE + 4, "v1.0.2", size=24, fill="muted", anchor="end", delay=2.2)
+    return p.svg()
+
+
 def rag(t: dict) -> str:
     p = Page(t, 10, "RAG Platform, building, foundation first: SQLite with FTS5, a local Qdrant store and a MiniLM embedding wrapper "
                     "are built but not wired together yet; MiniLM has only run against a stub. Planned on top: phase 4 ingest and chunk "
@@ -483,7 +512,7 @@ def tally(t: dict, counts: dict, repos: int, today: dt.date) -> str:
     return p.svg()
 
 
-PAGES = {"hero": hero, "pipo": pipo, "eventhorizon": event_horizon, "wrapped": github_wrapped, "codeflow-paper": codeflow, "kio": kio, "uea": uea, "aura": aura, "rag": rag, "ghops": ghops}
+PAGES = {"hero": hero, "pipo": pipo, "eventhorizon": event_horizon, "wrapped": github_wrapped, "codeflow-paper": codeflow, "kio": kio, "uea": uea, "aura": aura, "rag": rag, "ghops": ghops, "toolkit": toolkit}
 
 
 def main() -> None:

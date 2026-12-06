@@ -72,6 +72,16 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
 
 **gh-ops + Kestrel** `shipped` · my GitHub on autopilot, now with a sidekick: it watches my notifications, works out what actually needs me, diagnoses a red build down to the failing step and pings me on Telegram, and I can just ask it things · 1,674 tests pass · [source](https://github.com/aspire488/gh-ops)
 
+<a href="https://github.com/aspire488/agent-engineering-toolkit">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/toolkit.dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/toolkit.light.svg">
+    <img src="./assets/profile/toolkit.light.svg" width="720" alt="Agent Engineering Toolkit, shipped v1.0.2: 16 skills and 12 agents written once, installed by one small CLI (aet) into Claude Code, Codex, Gemini CLI, OpenCode and Copilot; Cursor is manual for now. Haiku does the chores, Sonnet builds, Opus only when it earns it.">
+  </picture>
+</a>
+
+**Agent Engineering Toolkit** `shipped · v1.0.2` · teaching coding agents the boring parts: 16 skills and 12 agents for design, building, debugging, testing, security, deploys, docs and marketing, written once and installed into Claude Code, Codex, Gemini CLI, OpenCode or Copilot with one tiny CLI · cheap models do the chores, Opus only when it earns it · CI green on the installer and 8 runnable templates; haven't tested every skill firing inside a live agent yet, and Cursor is manual for now · [release](https://github.com/aspire488/agent-engineering-toolkit/releases/latest) · [source](https://github.com/aspire488/agent-engineering-toolkit)
+
 ## In the workshop
 
 <picture>
