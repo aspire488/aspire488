@@ -151,15 +151,11 @@ def hero(t: dict) -> str:
     return p.svg()
 
 
-def pipo(t: dict, downloads: int | None = None) -> str:
+def pipo(t: dict) -> str:
     p = Page(t, 11, "Pipo's loop: you close the app, time passes, he builds, naps and heads out, you come back and he tells you what happened. No account, no analytics. Shipped as a v1.0 APK.")
     p.heading("Pipo")
     p.stamp("SHIPPED · v1.0", delay=1.6)
     flowchart(p, ["you close the app", "time passes", "he builds, naps, heads out", "you come back: he tells you"], 2 * RULE + 20)
-    # Live release traction, refreshed by the scheduled profile-card workflow.
-    p.box(535, 5 * RULE - 6, 160, 86, delay=0.8)
-    p.text(550, 5 * RULE + 30, str(downloads) if downloads is not None else "—", size=40, weight="700", fill="accent", delay=0.9)
-    p.text(550, 5 * RULE + 62, "APK DOWNLOADS", size=20, fill="muted", delay=1.0)
     # The loop closes, from the last step back to the first, and keeps going round.
     p.parts.append(
         f'<path d="M{X + 470} {2 * RULE + 256}H{W - 40}V{2 * RULE + 40}H{X + 300}" fill="none" stroke="{t["accent"]}" '
@@ -492,9 +488,8 @@ PAGES = {"hero": hero, "pipo": pipo, "eventhorizon": event_horizon, "wrapped": g
 
 def main() -> None:
     token = os.environ.get("GITHUB_TOKEN")
-    pipo_downloads = fetch_pipo_downloads() if token else None
     files = {
-        f"{name}.{theme}.svg": (pipo(t, pipo_downloads) if name == "pipo" else draw(t))
+        f"{name}.{theme}.svg": (pipo(t) if name == "pipo" else draw(t))
         for name, draw in PAGES.items() for theme, t in THEMES.items()
     }
     if token:
