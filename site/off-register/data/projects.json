@@ -90,9 +90,9 @@
     {
       "repo": "codeflow",
       "title": "CodeFlow",
-      "what": "A learning workspace that makes program state visible, for beginners in C, HTML, CSS and JavaScript.",
+      "what": "A learning workspace that makes program state visible, for beginners in C, HTML, CSS, JavaScript and data structures in C.",
       "stack": "vanilla JavaScript, Playwright",
-      "status": "shipped, live. 55 unit tests green in CI; 84 local and 70 production Playwright checks, run by hand.",
+      "status": "shipped, live, v1.3. 186 unit tests and 114 Playwright checks at desktop and phone sizes; predicted outputs checked against gcc.",
       "url": "https://github.com/aspire488/codeflow",
       "demo": "https://codeflow-app-sigma.vercel.app",
       "page": "./codeflow/",
