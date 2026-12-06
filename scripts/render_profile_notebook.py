@@ -330,7 +330,7 @@ def codeflow(t: dict) -> str:
     amber = "#d29922" if dark else "#9a6700"
     red = "#ff7b72" if dark else "#cf222e"
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" width="720" height="450" role="img" aria-labelledby="title desc">
-<title id="title">CodeFlow v1.1.0 — execution-first programming learning</title>
+<title id="title">CodeFlow v1.3.0 — execution-first programming learning</title>
 <desc id="desc">A developer learning workspace with a C editor, output preview, animated execution trace and shipped marker.</desc>
 <style>
 .rise{{opacity:0;transform:translateY(9px);animation:rise .55s cubic-bezier(.2,.7,.2,1) forwards}}
@@ -349,7 +349,7 @@ def codeflow(t: dict) -> str:
 <path d="M1 48H719" stroke="{line}"/>
 <circle cx="23" cy="24" r="5" fill="{red}"/><circle cx="41" cy="24" r="5" fill="{amber}"/><circle cx="59" cy="24" r="5" fill="{green}"/>
 <text x="84" y="30" fill="{muted}" font-family="ui-monospace,monospace" font-size="13">CODEFLOW / C BASICS / LOOP TRACE</text>
-<g class="stamp"><rect x="535" y="13" width="164" height="30" rx="5" fill="none" stroke="{green}" stroke-width="1.8"/><text x="617" y="33" fill="{green}" font-family="ui-monospace,monospace" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">SHIPPED v1.1.0</text></g>
+<g class="stamp"><rect x="535" y="13" width="164" height="30" rx="5" fill="none" stroke="{green}" stroke-width="1.8"/><text x="617" y="33" fill="{green}" font-family="ui-monospace,monospace" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">SHIPPED v1.3.0</text></g>
 <text x="28" y="88" fill="{ink}" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="750" class="rise">Learn by executing the logic.</text>
 <text x="28" y="111" fill="{muted}" font-family="Inter,Arial,sans-serif" font-size="13" class="rise" style="animation-delay:.08s">Read it · predict it · trace it · prove you understand it</text>
 <rect x="28" y="132" width="402" height="222" rx="10" fill="{panel}" stroke="{line}" class="rise" style="animation-delay:.15s"/>
@@ -379,10 +379,10 @@ def codeflow(t: dict) -> str:
 </g>
 <path d="M28 374H692" stroke="{line}"/>
 <g font-family="ui-monospace,monospace" font-size="12">
-<rect x="28" y="390" width="120" height="34" rx="7" fill="{panel2}" stroke="{line}"/><text x="88" y="411" text-anchor="middle" fill="{blue}">73 topics</text>
-<rect x="158" y="390" width="150" height="34" rx="7" fill="{panel2}" stroke="{line}"/><text x="233" y="411" text-anchor="middle" fill="{green}">132 quiz Qs</text>
-<rect x="318" y="390" width="150" height="34" rx="7" fill="{panel2}" stroke="{line}"/><text x="393" y="411" text-anchor="middle" fill="{amber}">11 screens</text>
-<text x="692" y="411" fill="{muted}" text-anchor="end">C · HTML · CSS · JS</text>
+<rect x="28" y="390" width="120" height="34" rx="7" fill="{panel2}" stroke="{line}"/><text x="88" y="411" text-anchor="middle" fill="{blue}">81 topics</text>
+<rect x="158" y="390" width="150" height="34" rx="7" fill="{panel2}" stroke="{line}"/><text x="233" y="411" text-anchor="middle" fill="{green}">219 quiz Qs</text>
+<rect x="318" y="390" width="150" height="34" rx="7" fill="{panel2}" stroke="{line}"/><text x="393" y="411" text-anchor="middle" fill="{amber}">124 algorithms</text>
+<text x="692" y="411" fill="{muted}" text-anchor="end">C · HTML · CSS · JS · DSA</text>
 </g>
 </svg>'''
 

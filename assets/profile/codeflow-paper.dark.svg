@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" width="720" height="450" role="img" aria-labelledby="title desc">
-<title id="title">CodeFlow v1.1.0 — execution-first programming learning</title>
+<title id="title">CodeFlow v1.3.0 — execution-first programming learning</title>
 <desc id="desc">A developer learning workspace with a C editor, output preview, animated execution trace and shipped marker.</desc>
 <style>
 .rise{opacity:0;transform:translateY(9px);animation:rise .55s cubic-bezier(.2,.7,.2,1) forwards}
@@ -18,7 +18,7 @@
 <path d="M1 48H719" stroke="#232e3b"/>
 <circle cx="23" cy="24" r="5" fill="#ff7b72"/><circle cx="41" cy="24" r="5" fill="#d29922"/><circle cx="59" cy="24" r="5" fill="#3fb950"/>
 <text x="84" y="30" fill="#9198a1" font-family="ui-monospace,monospace" font-size="13">CODEFLOW / C BASICS / LOOP TRACE</text>
-<g class="stamp"><rect x="535" y="13" width="164" height="30" rx="5" fill="none" stroke="#3fb950" stroke-width="1.8"/><text x="617" y="33" fill="#3fb950" font-family="ui-monospace,monospace" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">SHIPPED v1.1.0</text></g>
+<g class="stamp"><rect x="535" y="13" width="164" height="30" rx="5" fill="none" stroke="#3fb950" stroke-width="1.8"/><text x="617" y="33" fill="#3fb950" font-family="ui-monospace,monospace" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">SHIPPED v1.3.0</text></g>
 <text x="28" y="88" fill="#f0f6fc" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="750" class="rise">Learn by executing the logic.</text>
 <text x="28" y="111" fill="#9198a1" font-family="Inter,Arial,sans-serif" font-size="13" class="rise" style="animation-delay:.08s">Read it · predict it · trace it · prove you understand it</text>
 <rect x="28" y="132" width="402" height="222" rx="10" fill="#161b22" stroke="#232e3b" class="rise" style="animation-delay:.15s"/>
@@ -48,9 +48,9 @@
 </g>
 <path d="M28 374H692" stroke="#232e3b"/>
 <g font-family="ui-monospace,monospace" font-size="12">
-<rect x="28" y="390" width="120" height="34" rx="7" fill="#1c2430" stroke="#232e3b"/><text x="88" y="411" text-anchor="middle" fill="#58a6ff">73 topics</text>
-<rect x="158" y="390" width="150" height="34" rx="7" fill="#1c2430" stroke="#232e3b"/><text x="233" y="411" text-anchor="middle" fill="#3fb950">132 quiz Qs</text>
-<rect x="318" y="390" width="150" height="34" rx="7" fill="#1c2430" stroke="#232e3b"/><text x="393" y="411" text-anchor="middle" fill="#d29922">11 screens</text>
-<text x="692" y="411" fill="#9198a1" text-anchor="end">C · HTML · CSS · JS</text>
+<rect x="28" y="390" width="120" height="34" rx="7" fill="#1c2430" stroke="#232e3b"/><text x="88" y="411" text-anchor="middle" fill="#58a6ff">81 topics</text>
+<rect x="158" y="390" width="150" height="34" rx="7" fill="#1c2430" stroke="#232e3b"/><text x="233" y="411" text-anchor="middle" fill="#3fb950">219 quiz Qs</text>
+<rect x="318" y="390" width="150" height="34" rx="7" fill="#1c2430" stroke="#232e3b"/><text x="393" y="411" text-anchor="middle" fill="#d29922">124 algorithms</text>
+<text x="692" y="411" fill="#9198a1" text-anchor="end">C · HTML · CSS · JS · DSA</text>
 </g>
 </svg>

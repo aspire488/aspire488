@@ -60,7 +60,7 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
 
 **Campus Bus** `shipped · v1.1` · Java + MySQL college bus reservation system · 166 tests pass, tried on one PC so far · [Windows download](https://github.com/aspire488/campus-bus/releases/tag/v1.1) · [source](https://github.com/aspire488/campus-bus)
 
-<a href="https://codeflow-app-sigma.vercel.app"><img src="./assets/profile/codeflow-paper.dark.svg" width="720" alt="CodeFlow in a dark developer workspace: C code editor, output preview, animated execution trace, and shipped marker. Covers C, HTML, CSS, JavaScript and DSA in C."></a>
+<a href="https://codeflow-app-sigma.vercel.app"><img src="./assets/profile/codeflow-paper.dark.svg?v=3" width="720" alt="CodeFlow in a dark developer workspace: C code editor, output preview, animated execution trace, and shipped marker. Covers C, HTML, CSS, JavaScript and DSA in C."></a>
 
 **CodeFlow** `shipped · v1.3` · learn C, HTML, CSS, JavaScript and DSA in C by watching code run line by line: 81 topics, 219 quiz questions, 124 algorithm visualizations, every predicted output checked against gcc · 186 unit tests + 114 browser checks at desktop and phone sizes · [open the app](https://codeflow-app-sigma.vercel.app) · [source](https://github.com/aspire488/codeflow)
 
