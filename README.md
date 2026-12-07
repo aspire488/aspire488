@@ -50,7 +50,7 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
   <img src="./assets/profile/pipo.light.svg?v=2" width="720" alt="Pipo, shipped v1.0: you close the app, time passes, he builds, naps and heads out, you come back and he tells you what happened.">
 </picture>
 
-**Pipo** `shipped · v1.0` · a little robot who lives in your phone · [![Live GitHub APK downloads](https://img.shields.io/github/downloads/aspire488/Pipo/v1.0/total?style=flat-square&color=8FF5E2&label=APK%20downloads)](https://github.com/aspire488/Pipo/releases/tag/v1.0) · [get the APK](https://github.com/aspire488/Pipo/releases/tag/v1.0) · [source](https://github.com/aspire488/Pipo)
+**Pipo** `shipped · v1.0` · a little robot who lives in your phone · [![Live GitHub APK downloads](https://img.shields.io/github/downloads/aspire488/Pipo/v1.0/total?style=flat-square&color=8FF5E2&label=APK%20downloads)](https://github.com/aspire488/Pipo/releases/tag/v1.0) · [get the APK](https://github.com/aspire488/Pipo/releases/tag/v1.0) · [source](https://github.com/aspire488/Pipo) · [![Pipo is featured on Gaming World](https://gamingworld.uk/badges/featured-light.svg)](https://gamingworld.uk/previews/pipo?ref=badge)
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/aspire488/badge.svg)](https://hub.xerj.org/contributors/aspire488)
 
