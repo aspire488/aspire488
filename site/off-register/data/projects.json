@@ -239,7 +239,7 @@
       "evidence": [
         "release v1.0.2 (2026-12-06)",
         "tests: 14 files",
-        "CI: passing",
+        "CI: failure",
         "README 15.0 kB",
         "commits: 4"
       ],
@@ -362,7 +362,7 @@
         "tests: 1 files",
         "CI: passing",
         "README 9.9 kB",
-        "commits: 480"
+        "commits: 481"
       ],
       "visual": null,
       "links": [
