@@ -24,7 +24,7 @@
         "release v1.0 (2026-10-04)",
         "live: https://aspire488.github.io/Pipo/",
         "tests: 45 files",
-        "CI: failure",
+        "CI: passing",
         "README 11.8 kB",
         "commits: 91"
       ],
@@ -217,6 +217,41 @@
   ],
   "more": [
     {
+      "repo": "kairo-email-intelligence",
+      "title": "KAIRO",
+      "what": "Personal email intelligence for Gmail. It learns what your inbox is about, ranks mail P0 to P5, groups GitHub PR and CI noise, and answers questions about your mail with citations.",
+      "stack": "TypeScript, React, Express, Turso (libSQL), Gemini, Vercel",
+      "status": "shipped, live. Tested end to end on my own Gmail: sign-in, sync, triage, chat, light and dark. 151 unit tests pass. Google OAuth verification pending, so sign-in is limited to test users. Also ships as an Agensi agent skill; native desktop and iOS builds not verified.",
+      "url": "https://github.com/aspire488/kairo-email-intelligence",
+      "demo": "https://kairo-email-intelligence.vercel.app",
+      "page": null,
+      "release": null,
+      "category": "web",
+      "languages": [
+        "TypeScript",
+        "Shell",
+        "Rust"
+      ],
+      "updated": "2026-12-09",
+      "evidence": [
+        "live: https://kairo-email-intelligence.vercel.app",
+        "tests: 18 files",
+        "README 11.1 kB",
+        "commits: 44"
+      ],
+      "visual": null,
+      "links": [
+        {
+          "label": "live app",
+          "href": "https://kairo-email-intelligence.vercel.app"
+        },
+        {
+          "label": "GitHub",
+          "href": "https://github.com/aspire488/kairo-email-intelligence"
+        }
+      ]
+    },
+    {
       "repo": "agent-engineering-toolkit",
       "title": "Agent Engineering Toolkit",
       "what": "16 skills and 12 agents that teach coding agents the boring parts (tests, security, deploys, docs, design), written once and installed into Claude Code, Codex, Gemini CLI, OpenCode or Copilot by one tiny CLI.",
@@ -331,7 +366,6 @@
       "updated": "2026-11-15",
       "evidence": [
         "tests: 92 files",
-        "CI: passing",
         "README 52.5 kB",
         "commits: 66"
       ],
@@ -362,7 +396,7 @@
         "tests: 1 files",
         "CI: passing",
         "README 9.9 kB",
-        "commits: 481"
+        "commits: 482"
       ],
       "visual": null,
       "links": [
@@ -471,7 +505,7 @@
     "inspect_ai": "fork",
     "intellij-powershell": "fork",
     "jj": "fork",
-    "kairo-email-intelligence": "developing",
+    "kairo-email-intelligence": "shipped",
     "kestra": "fork",
     "Kio": "discovered",
     "KiroCrew": "fork",
