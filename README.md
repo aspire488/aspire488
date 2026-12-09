@@ -122,7 +122,7 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
   <img src="https://capsule-render.vercel.app/api?type=rect&color=F5F0E8&fontColor=20222B&height=115&section=header&text=KAIRO&fontSize=48&fontAlignY=42&desc=KNOW%20WHAT%20MATTERS.%20%20%2F%20%20PERSONAL%20EMAIL%20INTELLIGENCE&descSize=12&descAlignY=72" width="720" alt="KAIRO — Know what matters. Personal email intelligence."/>
 </a>
 
-**KAIRO** `building · active development` · a personal email operations agent that turns inbox noise into actionable intelligence · Gmail + Gemini, with OSS notification intelligence, natural-language inbox search, thread analysis, and approval-gated actions · web, desktop and mobile architecture in progress · [repository](https://github.com/aspire488/kairo-email-intelligence)
+**KAIRO** `working · web app tested on real Gmail` · personal email intelligence that learns what your inbox is about, ranks mail P0 to P5, groups GitHub PR and CI notifications, and answers questions about your mail with citations · Gmail + Gemini (bring your own free key), encrypted server sessions, light and dark UI · Android APK builds, desktop and iOS not verified yet · [repository](https://github.com/aspire488/kairo-email-intelligence)
 
 ## Tools I made for myself
 

@@ -11,6 +11,7 @@
   ],
   "archive": [],
   "pinned": [
+    "kairo-email-intelligence",
     "agent-engineering-toolkit",
     "Kio",
     "Universal-Engineering-Augmentation",
@@ -225,6 +226,18 @@
         {
           "label": "Release",
           "href": "https://github.com/aspire488/agent-engineering-toolkit/releases/latest"
+        }
+      ]
+    },
+    "kairo-email-intelligence": {
+      "title": "KAIRO",
+      "what": "Personal email intelligence for Gmail. It learns what your inbox is about, ranks mail P0 to P5, groups GitHub PR and CI noise, and answers questions about your mail with citations.",
+      "stack": "TypeScript, React, Express, SQLite, Gemini, Tauri, Capacitor",
+      "status": "working web app, tested on my own Gmail. 148 unit tests and 11 browser tests pass. Android APK builds but is not tried on a phone yet; desktop and iOS unverified. Each user brings their own free Gemini key.",
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/aspire488/kairo-email-intelligence"
         }
       ]
     }
