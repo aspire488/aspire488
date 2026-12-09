@@ -24,7 +24,7 @@
         "release v1.0 (2026-10-04)",
         "live: https://aspire488.github.io/Pipo/",
         "tests: 45 files",
-        "CI: passing",
+        "CI: failure",
         "README 11.8 kB",
         "commits: 91"
       ],
@@ -221,7 +221,7 @@
       "title": "KAIRO",
       "what": "Personal email intelligence for Gmail. It learns what your inbox is about, ranks mail P0 to P5, groups GitHub PR and CI noise, and answers questions about your mail with citations.",
       "stack": "TypeScript, React, Express, Turso (libSQL), Gemini, Vercel",
-      "status": "shipped, live. Tested end to end on my own Gmail: sign-in, sync, triage, chat, light and dark. 151 unit tests pass. Google OAuth verification pending, so sign-in is limited to test users. Also ships as an Agensi agent skill; native desktop and iOS builds not verified.",
+      "status": "shipped, live. Tested end to end on my own Gmail: sign-in, sync, triage, chat, light and dark. 151 unit tests pass. Google OAuth verification pending, so sign-in is limited to test users. Also ships as an Agensi agent skill; native desktop and iOS builds untested.",
       "url": "https://github.com/aspire488/kairo-email-intelligence",
       "demo": "https://kairo-email-intelligence.vercel.app",
       "page": null,
@@ -229,15 +229,16 @@
       "category": "web",
       "languages": [
         "TypeScript",
-        "Shell",
-        "Rust"
+        "JavaScript",
+        "CSS"
       ],
       "updated": "2026-12-09",
       "evidence": [
         "live: https://kairo-email-intelligence.vercel.app",
         "tests: 18 files",
-        "README 11.1 kB",
-        "commits: 44"
+        "CI: passing",
+        "README 11.5 kB",
+        "commits: 47"
       ],
       "visual": null,
       "links": [
@@ -366,6 +367,7 @@
       "updated": "2026-11-15",
       "evidence": [
         "tests: 92 files",
+        "CI: passing",
         "README 52.5 kB",
         "commits: 66"
       ],
