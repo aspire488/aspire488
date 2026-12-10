@@ -3,6 +3,7 @@
     "aspire488"
   ],
   "featured": [
+    "kairo-email-intelligence",
     "Pipo",
     "event-horizon",
     "codeflow",
@@ -11,7 +12,6 @@
   ],
   "archive": [],
   "pinned": [
-    "kairo-email-intelligence",
     "agent-engineering-toolkit",
     "Kio",
     "Universal-Engineering-Augmentation",
@@ -231,9 +231,11 @@
     },
     "kairo-email-intelligence": {
       "title": "KAIRO",
+      "demo": "https://kairo-email-intelligence.vercel.app",
+      "visual": "art/kairo.svg",
       "what": "Personal email intelligence for Gmail. It learns what your inbox is about, ranks mail P0 to P5, groups GitHub PR and CI noise, and answers questions about your mail with citations.",
-      "stack": "TypeScript, React, Express, Turso (libSQL), Gemini, Vercel",
-      "status": "shipped, live. Tested end to end on my own Gmail: sign-in, sync, triage, chat, light and dark. 151 unit tests pass. Google OAuth verification pending, so sign-in is limited to test users. Also ships as an Agensi agent skill; native desktop and iOS builds untested.",
+      "stack": "TypeScript, React, Express, Capacitor (Android), Turso (libSQL), Gemini, Vercel",
+      "status": "shipped, live on the web and as an Android app. Tested end to end on my own Gmail and a Galaxy S23: sign-in, auto sync, automatic Gmail labels, triage, chat, and a confirmed reply sent through Gmail. 160 unit tests pass. Google OAuth verification pending, so sign-in is limited to test users. Also live as an Agensi agent skill.",
       "links": [
         {
           "label": "live app",

@@ -82,6 +82,12 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
 
 **Agent Engineering Toolkit** `shipped · v1.0.2` · teaching coding agents the boring parts: 16 skills and 12 agents for design, building, debugging, testing, security, deploys, docs and marketing, written once and installed into Claude Code, Codex, Gemini CLI, OpenCode or Copilot with one tiny CLI · cheap models do the chores, Opus only when it earns it · CI green on the installer and 8 runnable templates; haven't tested every skill firing inside a live agent yet, and Cursor is manual for now · [release](https://github.com/aspire488/agent-engineering-toolkit/releases/latest) · [source](https://github.com/aspire488/agent-engineering-toolkit)
 
+<a href="https://github.com/aspire488/kairo-email-intelligence">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=F5F0E8&fontColor=20222B&height=115&section=header&text=KAIRO&fontSize=48&fontAlignY=42&desc=KNOW%20WHAT%20MATTERS.%20%20%2F%20%20PERSONAL%20EMAIL%20INTELLIGENCE&descSize=12&descAlignY=72" width="720" alt="KAIRO — Know what matters. Personal email intelligence."/>
+</a>
+
+**KAIRO** `shipped · live` · personal email intelligence that learns what your inbox is about, ranks mail P0 to P5, groups GitHub PR and CI notifications, and answers questions about your mail with citations · syncs on its own and files mail into KAIRO labels in Gmail; replies are sent only after you confirm · web app plus an Android app tested on a real phone · Gmail + Gemini (bring your own free key), encrypted sessions on Turso · also live as an Agensi agent skill · awaiting Google OAuth verification, so sign-in is limited to test users for now · [open KAIRO](https://kairo-email-intelligence.vercel.app) · [repository](https://github.com/aspire488/kairo-email-intelligence)
+
 ## In the workshop
 
 <picture>
@@ -115,14 +121,6 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
 </picture>
 
 **RAG Platform** `building · Phase 3 complete` · a resource-aware, local-first RAG foundation; hybrid retrieval and controlled generation are planned, not implemented yet · egress off by default · [source](https://github.com/aspire488/rag-platform)
-
-## In the signal
-
-<a href="https://github.com/aspire488/kairo-email-intelligence">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=F5F0E8&fontColor=20222B&height=115&section=header&text=KAIRO&fontSize=48&fontAlignY=42&desc=KNOW%20WHAT%20MATTERS.%20%20%2F%20%20PERSONAL%20EMAIL%20INTELLIGENCE&descSize=12&descAlignY=72" width="720" alt="KAIRO — Know what matters. Personal email intelligence."/>
-</a>
-
-**KAIRO** `shipped · live` · personal email intelligence that learns what your inbox is about, ranks mail P0 to P5, groups GitHub PR and CI notifications, and answers questions about your mail with citations · Gmail + Gemini, encrypted sessions on Turso, light and dark UI, installs as an app from the browser · also ships as an agent skill · awaiting Google OAuth verification, so sign-in is limited to test users for now · [open KAIRO](https://kairo-email-intelligence.vercel.app) · [repository](https://github.com/aspire488/kairo-email-intelligence)
 
 ## Tools I made for myself
 
