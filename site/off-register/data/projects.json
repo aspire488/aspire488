@@ -98,14 +98,14 @@
         "JavaScript",
         "Python"
       ],
-      "updated": "2026-12-07",
+      "updated": "2026-12-11",
       "evidence": [
         "release v1.0 (2026-10-04)",
         "live: https://aspire488.github.io/Pipo/",
         "tests: 45 files",
         "CI: failure",
         "README 11.8 kB",
-        "commits: 91"
+        "commits: 101"
       ],
       "visual": "art/pipo.svg",
       "links": [
@@ -269,13 +269,13 @@
       "languages": [
         "JavaScript"
       ],
-      "updated": "2026-12-04",
+      "updated": "2026-12-11",
       "evidence": [
         "release v2.0.0 (2026-12-04)",
         "live: https://github-wrapped-red.vercel.app",
         "tests: 1 files",
-        "README 15.9 kB",
-        "commits: 34"
+        "README 17.5 kB",
+        "commits: 40"
       ],
       "visual": "art/github-wrapped.svg",
       "links": [
@@ -400,9 +400,9 @@
       "updated": "2026-12-02",
       "evidence": [
         "tests: 1 files",
-        "CI: passing",
+        "CI: failure",
         "README 9.9 kB",
-        "commits: 483"
+        "commits: 484"
       ],
       "visual": null,
       "links": [
@@ -489,6 +489,8 @@
     "aios": "fork",
     "aspire488": "excluded",
     "AURA": "developing",
+    "awesome-github": "fork",
+    "awesome-github-profile-readme": "fork",
     "campus-bus": "featured",
     "cli": "fork",
     "clicky": "fork",
