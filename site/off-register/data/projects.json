@@ -98,14 +98,14 @@
         "JavaScript",
         "Python"
       ],
-      "updated": "2026-12-11",
+      "updated": "2026-12-13",
       "evidence": [
         "release v1.0 (2026-10-04)",
         "live: https://aspire488.github.io/Pipo/",
         "tests: 45 files",
         "CI: failure",
-        "README 11.8 kB",
-        "commits: 101"
+        "README 12.6 kB",
+        "commits: 103"
       ],
       "visual": "art/pipo.svg",
       "links": [
@@ -397,12 +397,12 @@
       "languages": [
         "Python"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-13",
       "evidence": [
         "tests: 1 files",
         "CI: failure",
-        "README 9.9 kB",
-        "commits: 485"
+        "README 10.2 kB",
+        "commits: 491"
       ],
       "visual": null,
       "links": [
@@ -489,8 +489,11 @@
     "aios": "fork",
     "aspire488": "excluded",
     "AURA": "developing",
+    "awesome-android-apps": "fork",
     "awesome-github": "fork",
     "awesome-github-profile-readme": "fork",
+    "awesome-indie-android-apps": "fork",
+    "awesome-kotlin": "fork",
     "campus-bus": "featured",
     "cli": "fork",
     "clicky": "fork",
@@ -512,6 +515,7 @@
     "icalendar": "fork",
     "inspect_ai": "fork",
     "intellij-powershell": "fork",
+    "jetpack-compose-awesome": "fork",
     "jj": "fork",
     "kairo-email-intelligence": "featured",
     "kestra": "fork",
@@ -522,6 +526,7 @@
     "medimind": "developing",
     "mvt": "fork",
     "N3MO": "fork",
+    "open-source-android-apps": "fork",
     "open-source-companies": "fork",
     "openai-agents-python": "fork",
     "OpenHands": "fork",
