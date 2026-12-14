@@ -269,13 +269,13 @@
       "languages": [
         "JavaScript"
       ],
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "evidence": [
         "release v2.0.0 (2026-12-04)",
         "live: https://github-wrapped-red.vercel.app",
         "tests: 1 files",
-        "README 17.5 kB",
-        "commits: 40"
+        "README 17.8 kB",
+        "commits: 42"
       ],
       "visual": "art/github-wrapped.svg",
       "links": [
@@ -402,7 +402,7 @@
         "tests: 1 files",
         "CI: failure",
         "README 10.2 kB",
-        "commits: 491"
+        "commits: 492"
       ],
       "visual": null,
       "links": [
