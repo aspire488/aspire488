@@ -515,6 +515,22 @@ def tally(t: dict, counts: dict, repos: int, today: dt.date) -> str:
     return p.svg()
 
 
+README = Path("README.md")
+TOTALS = ("<!--oss-totals-->", "<!--/oss-totals-->")
+
+
+def readme_totals(text: str, counts: dict) -> str:
+    """Rewrite the upstream totals between the README's oss-totals markers from the live counts; text outside is untouched."""
+    start, end = TOTALS
+    a, b = text.find(start), text.find(end)
+    if a < 0 or b < a:
+        return text
+    still_open = counts["open"] + counts["draft"]
+    total = sum(counts.values())
+    line = f"**{counts['merged']} merged upstream · {still_open} open · {counts['closed']} closed** across {total} external OSS PRs"
+    return text[: a + len(start)] + line + text[b:]
+
+
 PAGES = {"hero": hero, "pipo": pipo, "eventhorizon": event_horizon, "wrapped": github_wrapped, "codeflow-paper": codeflow, "kio": kio, "uea": uea, "aura": aura, "rag": rag, "ghops": ghops, "toolkit": toolkit}
 
 
@@ -538,6 +554,8 @@ def main() -> None:
             counts, repos = fetch_upstream()
             today = dt.datetime.now(dt.timezone.utc).date()
             files.update({f"tally.{theme}.svg": tally(t, counts, repos, today) for theme, t in THEMES.items()})
+            if README.exists():
+                README.write_text(readme_totals(README.read_text(encoding="utf-8"), counts), encoding="utf-8")
         except Exception as exc:
             print(f"warning: upstream tally unavailable; preserving existing tally cards: {exc}")
     OUT.mkdir(parents=True, exist_ok=True)
