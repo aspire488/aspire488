@@ -397,12 +397,12 @@
       "languages": [
         "Python"
       ],
-      "updated": "2026-12-13",
+      "updated": "2026-12-15",
       "evidence": [
         "tests: 1 files",
         "CI: failure",
-        "README 10.2 kB",
-        "commits: 492"
+        "README 10.5 kB",
+        "commits: 498"
       ],
       "visual": null,
       "links": [
