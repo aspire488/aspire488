@@ -371,6 +371,7 @@
       "updated": "2026-11-15",
       "evidence": [
         "tests: 92 files",
+        "CI: passing",
         "README 52.5 kB",
         "commits: 66"
       ],
@@ -401,7 +402,7 @@
         "tests: 1 files",
         "CI: failure",
         "README 10.5 kB",
-        "commits: 502"
+        "commits: 503"
       ],
       "visual": null,
       "links": [
