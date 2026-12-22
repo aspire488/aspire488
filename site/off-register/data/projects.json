@@ -402,7 +402,7 @@
         "tests: 1 files",
         "CI: failure",
         "README 10.5 kB",
-        "commits: 504"
+        "commits: 505"
       ],
       "visual": null,
       "links": [
@@ -526,6 +526,7 @@
     "medimind": "developing",
     "mvt": "fork",
     "N3MO": "fork",
+    "notype": "fork",
     "open-source-android-apps": "fork",
     "open-source-companies": "fork",
     "openai-agents-python": "fork",
