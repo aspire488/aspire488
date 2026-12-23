@@ -21,6 +21,18 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
 ## Shipped
 
 <p>
+  <a href="https://one-red-thread.vercel.app">
+    <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/thread.dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile/thread.light.svg">
+  <img src="./assets/profile/thread.light.svg" width="720" alt="One Red Thread, shipped and live: a one-minute Christmas film drawn live by code in the browser. A penguin runs find santa and gets 404: not found, so he runs git pull santa, and one red thread knits Santa stitch by stitch. 26,181 stitches, ten hidden surprises.">
+    </picture>
+  </a>
+</p>
+
+**One Red Thread** `shipped · live` · `$ find santa` says 404, so a penguin runs `$ git pull santa` and one red thread knits Santa: a one-minute Christmas film where every stitch, snowflake and note of music is made by code in your browser, with no image, model or audio files · my entry for FOSS Club SSET's 404: SANTA FOUND · ten surprises to find once it ends · 40 to 60 fps on a real Galaxy S23, iPhone and Mac not tried yet · [watch it](https://one-red-thread.vercel.app) · [source](https://github.com/aspire488/one-red-thread)
+
+<p>
   <a href="https://github-wrapped-red.vercel.app">
     <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/wrapped.dark.svg">

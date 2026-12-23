@@ -216,6 +216,33 @@ def github_wrapped(t: dict) -> str:
     return p.svg()
 
 
+def one_red_thread(t: dict) -> str:
+    p = Page(t, 10, "One Red Thread, shipped and live: a one-minute Christmas film drawn live by code in the browser. A penguin runs find santa and gets 404: not found, so he runs git pull santa, and one red thread knits Santa stitch by stitch. 26,181 stitches, ten hidden surprises.")
+    p.heading("One Red Thread")
+    p.stamp("SHIPPED · LIVE", y=7 * RULE - 6, delay=1.9)  # under the notes: the long heading fills the top line
+    # Santa in his embroidery hoop, still joined by one thread to the ball of yarn he is knitted from.
+    cx, cy = 200, 5 * RULE + 6
+    p.parts.append(f'<circle cx="{cx}" cy="{cy}" r="92" pathLength="1" fill="none" stroke="{t["box"]}" stroke-width="5"{anim("draw", 0.2)}/>')
+    p.box(cx - 9, cy - 106, 18, 14, rx=3, delay=0.4)
+    p.line(f"M{cx - 38} {cy}C{cx - 62} {cy + 34} {cx - 34} {cy + 74} {cx} {cy + 76}C{cx + 34} {cy + 74} {cx + 62} {cy + 34} {cx + 38} {cy}", "ink", width=3, delay=0.6)
+    p.line(f"M{cx} {cy + 24}C{cx - 10} {cy + 12} {cx - 26} {cy + 16} {cx - 32} {cy + 30}C{cx - 18} {cy + 36} {cx - 6} {cy + 34} {cx} {cy + 24}C{cx + 6} {cy + 34} {cx + 18} {cy + 36} {cx + 32} {cy + 30}C{cx + 26} {cy + 16} {cx + 10} {cy + 12} {cx} {cy + 24}", "ink", width=2, delay=0.8)
+    for dx in (-15, 15):
+        p.parts.append(f'<circle cx="{cx + dx}" cy="{cy + 3}" r="9" fill="none" stroke="{t["ink"]}" stroke-width="2"{anim("pop", 0.9)}/>')
+        p.parts.append(f'<circle cx="{cx + dx}" cy="{cy + 3}" r="3" fill="{t["ink"]}"{anim("pop", 0.9)}/>')
+    p.parts.append(f'<g{anim("pop", 1.0)}><path d="M{cx - 40} {cy - 18}C{cx - 34} {cy - 62} {cx} {cy - 82} {cx + 30} {cy - 62}C{cx + 52} {cy - 48} {cx + 58} {cy - 32} {cx + 60} {cy - 20}L{cx + 40} {cy - 18}Z" fill="{t["accent"]}"/>'
+                   f'<rect x="{cx - 46}" y="{cy - 22}" width="92" height="15" rx="7" fill="none" stroke="{t["ink"]}" stroke-width="2"/>'
+                   f'<circle cx="{cx + 61}" cy="{cy - 14}" r="9" fill="{t["ink"]}"/></g>')
+    bx, by = 366, 7 * RULE + 8
+    p.line(f"M{cx + 4} {cy + 76}C{cx + 20} {cy + 118} {cx + 80} {cy + 40} {cx + 104} {cy + 78}C{cx + 116} {cy + 100} {bx - 44} {by + 34} {bx - 20} {by + 14}", "accent", width=3, delay=1.1)
+    p.line(f"M{bx - 24} {by - 44}L{bx + 6} {by + 4}M{bx + 26} {by - 42}L{bx - 4} {by + 4}", "box", width=3, delay=1.3)
+    p.parts.append(f'<circle cx="{bx}" cy="{by}" r="25" fill="{t["accent"]}"{anim("pop", 1.4)}/>')
+    for i, (s, fill) in enumerate([("$ find santa", "open"), ("404: not found", "accent"), ("$ git pull santa", "open"), ("found.", "ink")]):
+        p.text(430, (3 + i) * RULE + 8, s, size=24, fill=fill, delay=1.2 + i * 0.2)
+    p.text(X, 9 * RULE - 4, "26,181 stitches, every one drawn by code", size=24, delay=1.6)
+    p.text(X, 10 * RULE - 4, "ten surprises are hiding in it", size=24, family=SERIF, italic=True, fill="muted", delay=1.8)
+    return p.svg()
+
+
 def kio(t: dict) -> str:
     p = Page(t, 9, "KIO convergence gates: C-1 context, C-2 registry and C-3 planning ticked, C-4 response next, C-7 plug in AURA later.")
     p.heading("KIO")
@@ -531,7 +558,7 @@ def readme_totals(text: str, counts: dict) -> str:
     return text[: a + len(start)] + line + text[b:]
 
 
-PAGES = {"hero": hero, "pipo": pipo, "eventhorizon": event_horizon, "wrapped": github_wrapped, "codeflow-paper": codeflow, "kio": kio, "uea": uea, "aura": aura, "rag": rag, "ghops": ghops, "toolkit": toolkit}
+PAGES = {"hero": hero, "pipo": pipo, "eventhorizon": event_horizon, "wrapped": github_wrapped, "thread": one_red_thread, "codeflow-paper": codeflow, "kio": kio, "uea": uea, "aura": aura, "rag": rag, "ghops": ghops, "toolkit": toolkit}
 
 
 def main() -> None:
