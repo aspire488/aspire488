@@ -397,12 +397,12 @@
       "languages": [
         "Python"
       ],
-      "updated": "2026-12-15",
+      "updated": "2026-12-23",
       "evidence": [
         "tests: 1 files",
         "CI: failure",
-        "README 10.5 kB",
-        "commits: 505"
+        "README 11.8 kB",
+        "commits: 538"
       ],
       "visual": null,
       "links": [
@@ -527,6 +527,7 @@
     "mvt": "fork",
     "N3MO": "fork",
     "notype": "fork",
+    "one-red-thread": "discovered",
     "open-source-android-apps": "fork",
     "open-source-companies": "fork",
     "openai-agents-python": "fork",
@@ -545,6 +546,7 @@
     "rtk": "fork",
     "rust-analyzer": "fork",
     "rust-clippy": "fork",
+    "sawaari": "fork",
     "siyuan": "fork",
     "Soup": "fork",
     "substrate": "fork",
