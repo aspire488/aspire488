@@ -119,14 +119,6 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
 **UEA** `public alpha` · deterministic engineering tools for coding agents · `uea-verify` CLI with source-based install documented · release workflow now smoke-tests wheels and publishes through PyPI Trusted Publishing once configured · reproducible benchmark harness; token savings remain unmeasured · [source](https://github.com/aspire488/Universal-Engineering-Augmentation)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/aura.dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile/aura.light.svg">
-  <img src="./assets/profile/aura.light.svg" width="720" alt="AURA, integration-validation branch: FastAPI memory and cognition backend with API, extension and integration tests; verification gate in progress.">
-</picture>
-
-**AURA** `implemented · partial CI verified` · KIO memory and cognition backend · deterministic knowledge-extractor tests and Python 3.14 CI merged and passing · full Docker-backed integration verification remains pending · [verification issue](https://github.com/aspire488/AURA/issues/2) · [source](https://github.com/aspire488/AURA)
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/rag.dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/profile/rag.light.svg">
   <img src="./assets/profile/rag.light.svg" width="720" alt="RAG Platform, building, foundation first: SQLite with FTS5, a local Qdrant store and a MiniLM embedding wrapper are built but not wired together yet; MiniLM has only run against a stub. Planned on top: phase 4 ingest and chunk (next up), phase 5 hybrid search with RRF, phase 6 generation with providers off by default. Egress off by default; only /health so far.">

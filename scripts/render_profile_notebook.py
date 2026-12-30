@@ -278,26 +278,6 @@ def uea(t: dict) -> str:
     return p.svg()
 
 
-def aura(t: dict) -> str:
-    p = Page(t, 9, "AURA: working, episodic and semantic memory, plus beliefs, goals and reasoning traces, behind a FastAPI service. Built, not verified; last worked on in June 2026.")
-    p.heading("AURA")
-    p.stamp("BUILT · NOT VERIFIED", delay=1.8)
-    # The FastAPI base goes down first, then memory layers stack up on top of it.
-    p.box(X, 6 * RULE + 20, 300, dashed=True, delay=0.2)
-    p.text(X + 16, 6 * RULE + 48, "FastAPI service", delay=0.2)
-    layers = ["working memory", "episodic memory", "semantic memory"]
-    for i, s in enumerate(layers):
-        y = (2 + i) * RULE + 22 + i * 8
-        d = 0.9 - i * 0.3
-        p.box(X + i * 18, y, 300 - i * 36, delay=d)
-        p.text(X + i * 18 + 16, y + 28, s, delay=d)
-    for i, s in enumerate(["+ beliefs", "+ goals", "+ reasoning traces"]):
-        p.text(X + 340, (3 + i) * RULE + 6, s, fill="muted", delay=1.1 + i * 0.15)
-    p.text(X, 8 * RULE + 20, "last touched in June 2026", size=24, family=SERIF, italic=True, fill="accent", delay=1.5)
-    p.text(X, 9 * RULE + 12, "joins KIO at gate C-7", size=24, family=SERIF, italic=True, fill="muted", delay=1.6)
-    return p.svg()
-
-
 def ghops(t: dict) -> str:
     p = Page(t, 12, "gh-ops with Kestrel, shipped: it watches my GitHub, keeps only what matters, diagnoses a red build "
                     "down to the failing step, then pings me on Telegram, and I can just ask it things. 1,674 tests.")
@@ -559,7 +539,7 @@ def readme_totals(text: str, counts: dict) -> str:
     return text[: a + len(start)] + line + text[b:]
 
 
-PAGES = {"hero": hero, "pipo": pipo, "eventhorizon": event_horizon, "wrapped": github_wrapped, "thread": one_red_thread, "codeflow-paper": codeflow, "kio": kio, "uea": uea, "aura": aura, "rag": rag, "ghops": ghops, "toolkit": toolkit}
+PAGES = {"hero": hero, "pipo": pipo, "eventhorizon": event_horizon, "wrapped": github_wrapped, "thread": one_red_thread, "codeflow-paper": codeflow, "kio": kio, "uea": uea, "rag": rag, "ghops": ghops, "toolkit": toolkit}
 
 
 def main() -> None:

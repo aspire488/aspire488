@@ -296,41 +296,6 @@ export const PROJECTS: Project[] = [
   },
 
   {
-    slug: 'aura',
-    name: 'AURA',
-    repo: 'aspire488/AURA',
-    tagline: 'An event-driven cognitive runtime: memory, reasoning, planning, orchestration.',
-    description: [
-      'The infrastructure layer under KIO — explicitly not a chatbot and not an agent framework in the prompt-chaining sense. Observation, identity, episodic/semantic/working memory with vector and graph retrieval, world model, probabilistic beliefs with per-claim confidence, hierarchical goals, structured reasoning traces and a confidence-gated decision layer.',
-      'Provider-agnostic over OpenAI, Gemini, Groq and OpenRouter; persistence on PostgreSQL, Redis, Neo4j and ChromaDB behind FastAPI.',
-    ],
-    categories: ['infrastructure'],
-    stack: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'Neo4j', 'ChromaDB'],
-    status: 'paused',
-    statusNote:
-      'Parked on the integration-validation branch since 28 Jun 2026. README badges claim MIT; no LICENSE file was confirmed in the tree.',
-    evidence: [
-      { label: 'Subsystems', value: '17', note: 'all marked implemented in the README table' },
-      { label: 'Storage', value: 'PostgreSQL · Redis · Neo4j · ChromaDB', note: 'persistence layer' },
-      { label: 'Providers', value: 'OpenAI · Gemini · Groq · OpenRouter', note: 'no vendor lock' },
-      { label: 'Branch', value: 'integration-validation', note: 'not main — the repo froze mid-life' },
-    ],
-    quote: {
-      text: 'AURA ≠ Chatbot · AURA ≠ LLM wrapper · AURA = cognitive operating system for persistent agents.',
-      source: 'aspire488/AURA README',
-    },
-    plates: [],
-    links: [
-      {
-        label: 'Repository',
-        href: 'https://github.com/aspire488/AURA',
-        kind: 'repo',
-      },
-    ],
-    rank: 80,
-  },
-
-  {
     slug: 'oss-atlas',
     name: 'OSS Atlas',
     repo: 'aspire488/oss-atlas',

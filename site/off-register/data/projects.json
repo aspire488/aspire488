@@ -417,37 +417,6 @@
       ]
     },
     {
-      "repo": "AURA",
-      "title": "AURA",
-      "what": "Memory for KIO: working, episodic and semantic memory behind an API.",
-      "stack": "Python, FastAPI",
-      "status": "built, not verified. last touched June 2026.",
-      "url": "https://github.com/aspire488/AURA",
-      "demo": null,
-      "page": null,
-      "release": null,
-      "category": "web",
-      "languages": [
-        "Python",
-        "TypeScript",
-        "JavaScript"
-      ],
-      "updated": "2026-11-29",
-      "evidence": [
-        "tests: 5 files",
-        "CI: passing",
-        "README 7.1 kB",
-        "commits: 59"
-      ],
-      "visual": null,
-      "links": [
-        {
-          "label": "GitHub",
-          "href": "https://github.com/aspire488/AURA"
-        }
-      ]
-    },
-    {
       "repo": "rag-platform",
       "title": "RAG Platform",
       "what": "A local-first RAG foundation. Hybrid retrieval and generation are planned, not built yet.",
@@ -488,7 +457,6 @@
     "ai-platform-aws": "fork",
     "aios": "fork",
     "aspire488": "excluded",
-    "AURA": "developing",
     "awesome-android-apps": "fork",
     "awesome-github": "fork",
     "awesome-github-profile-readme": "fork",
