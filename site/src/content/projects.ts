@@ -170,7 +170,7 @@ export const PROJECTS: Project[] = [
     statusNote:
       'Signed APK for Android 8.0+ (API 26). Device-validated on a Galaxy S23. No account, no analytics.',
     evidence: [
-      { label: 'Android release', value: 'v1.0', note: 'APK, 4 Oct 2026 — Android 8.0 and up' },
+      { label: 'Android release', value: 'v1.1', note: 'APK, 30 Dec 2026 — Android 8.0 and up' },
       { label: 'Test suite', value: '175 tests', note: 'per the repository badge' },
       { label: 'Live 3D world', value: 'GitHub Pages', note: 'day/night cycle, tap-to-call, “where is Pipo?”' },
       { label: 'Accounts', value: 'none', note: 'local JSON storage only' },
@@ -197,7 +197,7 @@ export const PROJECTS: Project[] = [
       { label: 'Repository', href: 'https://github.com/aspire488/Pipo', kind: 'repo' },
       { label: 'Live 3D world', href: 'https://aspire488.github.io/Pipo/', kind: 'demo' },
       { label: 'Classic demo', href: 'https://aspire488.github.io/Pipo/classic/', kind: 'demo' },
-      { label: 'APK release v1.0', href: 'https://github.com/aspire488/Pipo/releases/tag/v1.0', kind: 'release' },
+      { label: 'APK release v1.1', href: 'https://github.com/aspire488/Pipo/releases/latest', kind: 'release' },
     ],
     rank: 96,
   },
