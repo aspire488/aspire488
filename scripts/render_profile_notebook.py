@@ -244,7 +244,7 @@ def one_red_thread(t: dict) -> str:
 
 
 def kio(t: dict) -> str:
-    p = Page(t, 9, "KIO convergence gates: C-1 context, C-2 registry and C-3 planning ticked, C-4 response next, C-7 plug in AURA later.")
+    p = Page(t, 9, "KIO convergence gates: C-1 context, C-2 registry and C-3 planning ticked, C-4 response next.")
     p.heading("KIO")
     p.stamp("BUILDING", delay=1.7)
     rows = [("C-1  context", True), ("C-2  registry", True), ("C-3  planning", True), ("C-4  response", False)]
@@ -256,9 +256,6 @@ def kio(t: dict) -> str:
     p.parts.append(f'<g{anim("pop", 1.3)}><g class="nudge">')
     p.text(X + 290, 6 * RULE + 28, "← next up", size=26, family=SERIF, italic=True, fill="accent")
     p.parts.append("</g></g>")
-    p.text(X + 38, 7 * RULE + 28, "⋮", size=26, fill="muted", delay=1.4)
-    p.checkbox(X, 8 * RULE + 28, False, 1.5)
-    p.text(X + 38, 8 * RULE + 28, "C-7  plug in AURA", size=26, fill="muted", delay=1.5)
     p.text(W - 30, 3 * RULE + 28, "phase 0:", size=24, family=SERIF, italic=True, fill="muted", anchor="end", delay=0.9)
     p.text(W - 30, 4 * RULE + 28, "deleted 5,167 lines", size=24, family=SERIF, italic=True, fill="muted", anchor="end", delay=1.0)
     return p.svg()

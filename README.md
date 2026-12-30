@@ -105,7 +105,7 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/kio.dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/profile/kio.light.svg">
-  <img src="./assets/profile/kio.light.svg" width="720" alt="KIO, building: gates C-1 context, C-2 registry and C-3 planning ticked, C-4 response next, C-7 plug in AURA later. Phase 0 deleted 5,167 lines.">
+  <img src="./assets/profile/kio.light.svg" width="720" alt="KIO, building: gates C-1 context, C-2 registry and C-3 planning ticked, C-4 response next. Phase 0 deleted 5,167 lines.">
 </picture>
 
 **KIO** `building` · the kernel of my companion runtime, rebuilt one gate at a time · [source](https://github.com/aspire488/Kio)
