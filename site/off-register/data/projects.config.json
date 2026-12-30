@@ -48,7 +48,7 @@
       "title": "Pipo",
       "what": "A little robot who lives in your phone. Close the app and he builds, naps and heads out; come back and he tells you what happened.",
       "stack": "Kotlin, Android",
-      "status": "shipped v1.0. Android APK.",
+      "status": "shipped v1.2. Android APK.",
       "visual": "art/pipo.svg",
       "links": [
         {

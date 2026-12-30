@@ -59,10 +59,10 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pipo.dark.svg?v=2">
   <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pipo.light.svg?v=2">
-  <img src="./assets/profile/pipo.light.svg?v=2" width="720" alt="Pipo, shipped v1.1: you close the app, time passes, he builds, naps and heads out, you come back and he tells you what happened.">
+  <img src="./assets/profile/pipo.light.svg?v=2" width="720" alt="Pipo, shipped v1.2: you close the app, time passes, he builds, naps and heads out, you come back and he tells you what happened.">
 </picture>
 
-**Pipo** `shipped · v1.1` · a little robot who lives in your phone · [![Live GitHub APK downloads](https://img.shields.io/github/downloads/aspire488/Pipo/total?style=flat-square&color=8FF5E2&label=APK%20downloads)](https://github.com/aspire488/Pipo/releases/latest) · [get the APK](https://github.com/aspire488/Pipo/releases/latest) · [source](https://github.com/aspire488/Pipo) · [![Pipo is featured on Gaming World](https://gamingworld.uk/badges/featured-light.svg)](https://gamingworld.uk/previews/pipo?ref=badge)
+**Pipo** `shipped · v1.2` · a little robot who lives in your phone · [![Live GitHub APK downloads](https://img.shields.io/github/downloads/aspire488/Pipo/total?style=flat-square&color=8FF5E2&label=APK%20downloads)](https://github.com/aspire488/Pipo/releases/latest) · [get the APK](https://github.com/aspire488/Pipo/releases/latest) · [source](https://github.com/aspire488/Pipo) · [![Pipo is featured on Gaming World](https://gamingworld.uk/badges/featured-light.svg)](https://gamingworld.uk/previews/pipo?ref=badge)
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/aspire488/badge.svg)](https://hub.xerj.org/contributors/aspire488)
 
