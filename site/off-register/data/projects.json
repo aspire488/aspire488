@@ -63,7 +63,7 @@
       "evidence": [
         "release v1.0.2 (2026-12-06)",
         "tests: 14 files",
-        "CI: passing",
+        "CI: failure",
         "README 15.0 kB",
         "commits: 5"
       ],
@@ -95,17 +95,17 @@
       "category": "app",
       "languages": [
         "Kotlin",
-        "JavaScript",
-        "Python"
+        "Python",
+        "JavaScript"
       ],
-      "updated": "2026-12-24",
+      "updated": "2026-12-30",
       "evidence": [
         "release v1.2 (2026-12-30)",
         "live: https://aspire488.github.io/Pipo/",
-        "tests: 45 files",
+        "tests: 43 files",
         "CI: failure",
-        "README 12.6 kB",
-        "commits: 104"
+        "README 12.9 kB",
+        "commits: 108"
       ],
       "visual": "art/pipo.svg",
       "links": [
@@ -267,15 +267,17 @@
       },
       "category": "web",
       "languages": [
-        "JavaScript"
+        "JavaScript",
+        "Python",
+        "HTML"
       ],
-      "updated": "2026-12-14",
+      "updated": "2026-12-26",
       "evidence": [
         "release v2.0.0 (2026-12-04)",
         "live: https://github-wrapped-red.vercel.app",
         "tests: 1 files",
-        "README 17.8 kB",
-        "commits: 42"
+        "README 18.0 kB",
+        "commits: 47"
       ],
       "visual": "art/github-wrapped.svg",
       "links": [
@@ -397,12 +399,12 @@
       "languages": [
         "Python"
       ],
-      "updated": "2026-12-24",
+      "updated": "2026-12-27",
       "evidence": [
         "tests: 1 files",
         "CI: passing",
-        "README 11.9 kB",
-        "commits: 541"
+        "README 12.5 kB",
+        "commits: 555"
       ],
       "visual": null,
       "links": [
