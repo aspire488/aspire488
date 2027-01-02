@@ -164,9 +164,9 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/activity.dark.svg?v=20270102">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/activity.light.svg?v=20270102">
-    <img src="./assets/profile/activity.dark.svg?v=20270102" width="100%" alt="Green contribution-history grid showing daily activity during calendar year 2027.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/activity.dark.svg?v=20270102-fullgrid">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/activity.light.svg?v=20270102-fullgrid">
+    <img src="./assets/profile/activity.dark.svg?v=20270102-fullgrid" width="100%" alt="Green contribution-history grid showing daily activity during calendar year 2027.">
   </picture>
 </p>
 
