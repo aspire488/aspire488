@@ -33,7 +33,7 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: aspire488
-          cards: overview,contributions,composition,rhythm,languages
+          cards: overview,composition,rhythm,languages
           output-dir: assets/profile
           themes: light,dark
           commit: false
@@ -48,7 +48,7 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: aspire488
-          cards: overview,contributions,composition,rhythm,languages
+          cards: overview,composition,rhythm,languages
           output-dir: assets/profile
           themes: light,dark
           commit: false

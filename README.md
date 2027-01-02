@@ -156,14 +156,6 @@ I'm a Computer Science and Engineering undergraduate at SCMS School of Engineeri
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/contributions.dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/contributions.light.svg">
-    <img src="./assets/profile/contributions.dark.svg" width="100%" alt="Live-generated GitHub contribution activity and streak statistics.">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/activity.dark.svg?v=20270102-squarecells-v2">
     <source media="(prefers-color-scheme: light)" srcset="./assets/profile/activity.light.svg?v=20270102-squarecells-v2">
     <img src="./assets/profile/activity.dark.svg?v=20270102-squarecells-v2" width="100%" alt="Green contribution-history grid showing daily activity during calendar year 2027.">
