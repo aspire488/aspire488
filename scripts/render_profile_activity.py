@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the rolling GitHub contribution history used by the profile README."""
+"""Render the current calendar-year GitHub contribution history used by the profile README."""
 from __future__ import annotations
 
 import datetime as dt
@@ -36,7 +36,7 @@ LEVELS = {
 
 def graphql() -> dict:
     end = dt.datetime.now(dt.timezone.utc).date()
-    start = end - dt.timedelta(days=365)
+    start = dt.date(end.year, 1, 1)
     query = """
     query($login:String!, $from:DateTime!, $to:DateTime!) {
       user(login:$login) {
@@ -120,13 +120,13 @@ def render(calendar: dict, theme: dict, theme_name: str, end_date: dt.date) -> s
     current_streak, longest_streak = streaks(all_days)
     total = calendar["totalContributions"]
     out = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" width="{WIDTH}" height="{HEIGHT}" role="img" aria-label="Contribution history for {LOGIN}: {total} contributions in the past 12 months, through {end_date.isoformat()}.">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" width="{WIDTH}" height="{HEIGHT}" role="img" aria-label="Contribution history for {LOGIN}: {total} contributions in {end_date.year}, through {end_date.isoformat()}.">',
         "<title>Contribution history</title>",
-        f'<desc>Rolling contribution history for {LOGIN} through {end_date.isoformat()}.</desc>',
+        f'<desc>Calendar-year contribution history for {LOGIN} through {end_date.isoformat()}.</desc>',
         f'<rect width="{WIDTH}" height="{HEIGHT}" rx="12" fill="{theme["bg"]}"/>',
         f'<rect x="1" y="1" width="{WIDTH-2}" height="{HEIGHT-2}" rx="11" fill="none" stroke="{theme["border"]}"/>',
-        f'<text x="22" y="30" fill="{theme["text"]}" font-family="Arial,sans-serif" font-size="17" font-weight="700">Contribution history</text>',
-        f'<text x="22" y="49" fill="{theme["muted"]}" font-family="Arial,sans-serif" font-size="10">ROLLING 12 MONTHS • THROUGH {end_date.isoformat()}</text>',
+        f'<text x="22" y="30" fill="{theme["text"]}" font-family="Arial,sans-serif" font-size="17" font-weight="700">Contribution history · {end_date.year}</text>',
+        f'<text x="22" y="49" fill="{theme["muted"]}" font-family="Arial,sans-serif" font-size="10">CALENDAR YEAR {end_date.year} • THROUGH {end_date.isoformat()}</text>',
     ]
     for week, label in labels:
         out.append(f'<text x="{LEFT + week*STEP}" y="78" fill="{theme["muted"]}" font-family="Arial,sans-serif" font-size="10">{label}</text>')
@@ -144,7 +144,7 @@ def render(calendar: dict, theme: dict, theme_name: str, end_date: dt.date) -> s
     for i, fill in enumerate([theme["empty"], theme["l1"], theme["l2"], theme["l3"], theme["l4"]]):
         out.append(f'<rect x="{62+i*18}" y="241" width="12" height="12" rx="3" fill="{fill}"/>')
     out.append(f'<text x="160" y="250" fill="{theme["muted"]}" font-family="Arial,sans-serif" font-size="10">More</text>')
-    out.append(f'<text x="22" y="300" fill="{theme["muted"]}" font-family="Arial,sans-serif" font-size="10">{total} contributions in the past 12 months • current streak {current_streak} days • longest streak {longest_streak} days</text>')
+    out.append(f'<text x="22" y="300" fill="{theme["muted"]}" font-family="Arial,sans-serif" font-size="10">{total} contributions in {end_date.year} • current streak {current_streak} days • longest streak {longest_streak} days</text>')
     out.append(f'<text x="1078" y="340" text-anchor="end" fill="{theme["muted"]}" font-family="monospace" font-size="9">REFRESHED {end_date.isoformat()}</text></svg>')
     return "".join(out)
 
