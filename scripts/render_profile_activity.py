@@ -94,26 +94,39 @@ def streaks(days: list[dict]) -> tuple[int, int]:
     return current_streak, longest
 
 def render(calendar: dict, theme: dict, theme_name: str, end_date: dt.date) -> str:
-    weeks = calendar["weeks"]
+    # Always render the complete calendar year. GitHub's API only returns weeks
+    # through the requested end date, so pad the remaining dates as empty cells.
+    start_date = dt.date(end_date.year, 1, 1)
+    grid_start = start_date - dt.timedelta(days=(start_date.weekday() + 1) % 7)
+    year_end = dt.date(end_date.year, 12, 31)
+    grid_end = year_end + dt.timedelta(days=(5 - year_end.weekday()) % 7)
+    actual = {
+        day["date"]: day
+        for week in calendar["weeks"]
+        for day in week["contributionDays"]
+    }
+    dates = []
+    cursor = grid_start
+    while cursor <= grid_end:
+        dates.append(cursor)
+        cursor += dt.timedelta(days=1)
+    weeks = [dates[i:i + 7] for i in range(0, len(dates), 7)]
     cells = []
     all_days = []
     for week in weeks:
-        by_day = {d["date"]: d for d in week["contributionDays"]}
         row = []
-        first = dt.date.fromisoformat(week["contributionDays"][0]["date"])
-        for offset in range(7):
-            date = first + dt.timedelta(days=offset)
-            item = by_day.get(date.isoformat(), {
+        for date in week:
+            item = actual.get(date.isoformat(), {
                 "date": date.isoformat(), "contributionCount": 0, "contributionLevel": "NONE"
             })
-            row.append(LEVELS[item["contributionLevel"]])
-            if date <= end_date:
+            row.append(LEVELS[item["contributionLevel"]] if start_date <= date <= end_date else 0)
+            if start_date <= date <= end_date:
                 all_days.append(item)
         cells.append(row)
 
     labels = []
     for i, week in enumerate(weeks):
-        first = dt.date.fromisoformat(week["contributionDays"][0]["date"])
+        first = week[0]
         if i == 0 or first.day <= 7:
             labels.append((i, first.strftime("%b")))
 
@@ -122,7 +135,7 @@ def render(calendar: dict, theme: dict, theme_name: str, end_date: dt.date) -> s
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" width="{WIDTH}" height="{HEIGHT}" role="img" aria-label="Contribution history for {LOGIN}: {total} contributions in {end_date.year}, through {end_date.isoformat()}.">',
         "<title>Contribution history</title>",
-        f'<desc>Calendar-year contribution history for {LOGIN} through {end_date.isoformat()}.</desc>',
+        f'<desc>Full calendar-year contribution history for {LOGIN}; future dates are left blank. Updated through {end_date.isoformat()}.</desc>',
         f'<rect width="{WIDTH}" height="{HEIGHT}" rx="12" fill="{theme["bg"]}"/>',
         f'<rect x="1" y="1" width="{WIDTH-2}" height="{HEIGHT-2}" rx="11" fill="none" stroke="{theme["border"]}"/>',
         f'<text x="22" y="30" fill="{theme["text"]}" font-family="Arial,sans-serif" font-size="17" font-weight="700">Contribution history · {end_date.year}</text>',
@@ -133,12 +146,9 @@ def render(calendar: dict, theme: dict, theme_name: str, end_date: dt.date) -> s
 
     for w, row in enumerate(cells):
         for d, level in enumerate(row):
-            date = dt.date.fromisoformat(weeks[w]["contributionDays"][0]["date"]) + dt.timedelta(days=d)
+            date = weeks[w][d]
             fill = [theme["empty"], theme["l1"], theme["l2"], theme["l3"], theme["l4"]][level]
-            future = date > end_date
-            stroke = f' stroke="{theme["border"]}" stroke-opacity=".35"' if future else ""
-            fill = theme["bg"] if future else fill
-            out.append(f'<rect x="{LEFT+w*STEP}" y="{TOP+d*STEP}" width="{CELL}" height="{CELL}" rx="3" fill="{fill}"{stroke}/>')
+            out.append(f'<rect x="{LEFT+w*STEP}" y="{TOP+d*STEP}" width="{CELL}" height="{CELL}" rx="3" fill="{fill}"/>')
 
     out.append(f'<text x="22" y="250" fill="{theme["muted"]}" font-family="Arial,sans-serif" font-size="10">Less</text>')
     for i, fill in enumerate([theme["empty"], theme["l1"], theme["l2"], theme["l3"], theme["l4"]]):
