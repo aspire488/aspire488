@@ -19,14 +19,14 @@
         "JavaScript",
         "Makefile"
       ],
-      "updated": "2026-12-10",
+      "updated": "2027-01-02",
       "evidence": [
         "release v1.0.0 (2026-12-10)",
         "live: https://kairo-email-intelligence.vercel.app",
         "tests: 20 files",
-        "CI: passing",
+        "CI: failure",
         "README 12.8 kB",
-        "commits: 59"
+        "commits: 60"
       ],
       "visual": "art/kairo.svg",
       "links": [
@@ -98,14 +98,14 @@
         "Python",
         "JavaScript"
       ],
-      "updated": "2026-12-30",
+      "updated": "2027-01-02",
       "evidence": [
         "release v1.2 (2026-12-30)",
         "live: https://aspire488.github.io/Pipo/",
         "tests: 43 files",
         "CI: failure",
         "README 12.9 kB",
-        "commits: 108"
+        "commits: 109"
       ],
       "visual": "art/pipo.svg",
       "links": [
@@ -143,12 +143,12 @@
         "JavaScript",
         "CSS"
       ],
-      "updated": "2026-11-01",
+      "updated": "2027-01-02",
       "evidence": [
         "live: https://event-horizon-teal.vercel.app",
         "tests: 12 files",
         "README 16.8 kB",
-        "commits: 16"
+        "commits: 17"
       ],
       "visual": "art/event-horizon.svg",
       "links": [
@@ -185,14 +185,14 @@
         "C",
         "CSS"
       ],
-      "updated": "2026-12-06",
+      "updated": "2027-01-02",
       "evidence": [
         "release v1.3.0 (2026-12-06)",
         "live: https://codeflow-app-sigma.vercel.app",
         "tests: 24 files",
         "CI: passing",
         "README 7.8 kB",
-        "commits: 54"
+        "commits: 55"
       ],
       "visual": "art/codeflow.svg",
       "links": [
@@ -271,13 +271,13 @@
         "Python",
         "HTML"
       ],
-      "updated": "2026-12-26",
+      "updated": "2027-01-02",
       "evidence": [
         "release v2.0.0 (2026-12-04)",
         "live: https://github-wrapped-red.vercel.app",
         "tests: 1 files",
         "README 18.0 kB",
-        "commits: 47"
+        "commits: 48"
       ],
       "visual": "art/github-wrapped.svg",
       "links": [
@@ -341,12 +341,12 @@
       "languages": [
         "Python"
       ],
-      "updated": "2026-11-29",
+      "updated": "2027-01-02",
       "evidence": [
         "tests: 9 files",
         "CI: passing",
         "README 13.4 kB",
-        "commits: 47"
+        "commits: 48"
       ],
       "visual": null,
       "links": [
@@ -373,7 +373,7 @@
       "updated": "2026-11-15",
       "evidence": [
         "tests: 92 files",
-        "CI: failure",
+        "CI: passing",
         "README 52.5 kB",
         "commits: 66"
       ],
@@ -399,12 +399,12 @@
       "languages": [
         "Python"
       ],
-      "updated": "2026-12-27",
+      "updated": "2027-01-02",
       "evidence": [
         "tests: 1 files",
         "CI: failure",
         "README 12.5 kB",
-        "commits: 556"
+        "commits: 559"
       ],
       "visual": null,
       "links": [
